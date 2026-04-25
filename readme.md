@@ -1,6 +1,8 @@
 # Aero Damage Calc
 基于 [@smogon/calc](https://github.com/smogon/damage-calc/) 的宝可梦伤害计算器 UI。
 
+[Github Page](https://aeroblast.github.io/aero-damage-calc/)
+
 ## 饼
 目标，想写，但不见得动手
 + 完善语言切换
