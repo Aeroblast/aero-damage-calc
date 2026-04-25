@@ -1,0 +1,198 @@
+.sprite-type {
+    display: block;
+    height: 100%;
+    width: 100%;
+    /* 50×1050 */
+    background: url(../imgs/type_icons.webp) no-repeat;
+    background-size: 100% 2100%
+}
+
+.sprite-category {
+    display: block;
+    height: 100%;
+    width: 100%;
+    /* 50×1050 */
+    background: url(../imgs/type_icons.webp) no-repeat;
+    background-size: 100% 2100%;
+    margin: auto;
+}
+
+.sprite-type-bg {
+    display: inline-block;
+    height: 1.25em;
+    width: 1.25em;
+    padding: 0;
+    border-radius: 0.2em;
+}
+
+.sprite-type-bg-Normal {
+    background-color: #9fa19f
+}
+
+.sprite-type-Normal {
+    background-position: 0 0
+}
+
+
+.sprite-type-bg-Fighting {
+    background-color: #ff8000;
+}
+
+.sprite-type-Fighting {
+    background-position: 0 5%;
+}
+
+.sprite-type-bg-Flying {
+    background-color: #81b9ef;
+}
+
+.sprite-type-Flying {
+    background-position: 0 10%;
+}
+
+.sprite-type-bg-Poison {
+    background-color: #9141cb;
+}
+
+.sprite-type-Poison {
+    background-position: 0 15%;
+}
+
+.sprite-type-bg-Ground {
+    background-color: #915121;
+}
+
+.sprite-type-Ground {
+    background-position: 0 20%;
+}
+
+.sprite-type-bg-Rock {
+    background-color: #afa981
+}
+
+.sprite-type-Rock {
+    background-position: 0 25%;
+}
+
+.sprite-type-bg-Bug {
+    background-color: #91a119
+}
+
+.sprite-type-Bug {
+    background-position: 0 30%
+}
+
+.sprite-type-bg-Ghost {
+    background-color: #704170
+}
+
+.sprite-type-Ghost {
+    background-position: 0 35%;
+}
+
+.sprite-type-bg-Steel {
+    background-color: #60a1b8
+}
+
+.sprite-type-Steel {
+    background-position: 0 40%;
+}
+
+.sprite-type-bg-Fire {
+    background-color: #e62829
+}
+
+.sprite-type-Fire {
+    background-position: 0 45%;
+}
+
+.sprite-type-bg-Water {
+    background-color: #2980ef
+}
+
+.sprite-type-Water {
+    background-position: 0 50%
+}
+
+.sprite-type-bg-Grass {
+    background-color: #3fa129
+}
+
+.sprite-type-Grass {
+    background-position: 0 55%;
+}
+
+.sprite-type-bg-Electric {
+    background-color: #fac000
+}
+
+.sprite-type-Electric {
+    background-position: 0 60%
+}
+
+.sprite-type-bg-Psychic {
+    background-color: #ef4179
+}
+
+.sprite-type-Psychic {
+    background-position: 0 65%;
+}
+
+.sprite-type-bg-Ice {
+    background-color: #3fd8ff
+}
+
+.sprite-type-Ice {
+    background-position: 0 70%;
+}
+
+.sprite-type-bg-Dragon {
+    background-color: #5060e1
+}
+
+.sprite-type-Dragon {
+    background-position: 0 75%;
+}
+
+.sprite-type-bg-Dark {
+    background-color: #50413f
+}
+
+.sprite-type-Dark {
+    background-position: 0 80%;
+}
+
+.sprite-type-bg-Fairy {
+    background-color: #ef70ef
+}
+
+.sprite-type-Fairy {
+    background-position: 0 85%;
+}
+
+
+
+.sprite-category-bg {
+    display: inline-block;
+    height: 1.25em;
+    width: 1.4em;
+    border-radius: 0.625em;
+    padding: 0px 1px;
+}
+
+
+.sprite-category-bg-category {
+    background-color: #777777
+}
+
+.sprite-category-Physical {
+    background-position: 0 90%
+}
+
+.sprite-category-Special {
+    background-position: 0 95%;
+}
+
+.sprite-category-Status {
+    background-position: 0 100%;
+}

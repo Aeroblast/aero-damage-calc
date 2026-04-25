@@ -1,0 +1,472 @@
+[Defensive]
+光粉		ひかりのこな	Bright Powder	[Accuracy]
+气势头带	氣勢頭帶	きあいのハチマキ	Focus Band
+气势披带	氣勢披帶	きあいのタスキ	Focus Sash
+进化奇石	進化奇石	しんかのきせき	Eviolite
+气球	氣球	ふうせん	Air Balloon
+防尘护目镜	防塵護目鏡	ぼうじんゴーグル	Safety Goggles
+突击背心	突擊背心	とつげきチョッキ	Assault Vest
+部位护具	部位護具	ぼうごパット	Protective Pads
+厚底靴	厚底靴	あつぞこブーツ	Heavy-Duty Boots
+密探斗篷	密探斗篷	おんみつマント	Covert Cloak
+清净坠饰	清淨墜飾	クリアチャーム	Clear Amulet
+特性护具	特性護具	とくせいガード	Ability Shield
+
+
+
+
+[Offensive]
+先制之爪		せんせいのツメ	Quick Claw	[Quick]
+王者之证	王者之證	おうじゃのしるし	King's Rock	[Flinch]
+锐利之牙	銳利之牙	するどいキバ	Razor Fang	[Flinch]
+焦点镜	焦點鏡	ピントレンズ	Scope Lens	[Critical]
+锐利之爪	銳利之爪	するどいツメ	Razor Claw	[Critical]
+讲究头带	講究頭帶	こだわりハチマキ	Choice Band	[Atk]
+讲究眼镜	講究眼鏡	こだわりメガネ	Choice Specs	[SpA]
+讲究围巾	講究圍巾	こだわりスカーフ	Choice Scarf	[Spe]
+广角镜	廣角鏡	こうかくレンズ	Wide Lens	[Accuracy]
+力量头带	力量頭帶	ちからのハチマキ	Muscle Band	[Physic]
+博识眼镜	博識眼鏡	ものしりメガネ	Wise Glasses	[Special]
+达人带	達人帶	たつじんのおび	Expert Belt	[Effective]
+生命宝珠	生命寶珠	いのちのたま	Life Orb
+强力香草	強力香草	パワフルハーブ	Power Herb
+对焦镜	對焦鏡	フォーカスレンズ	Zoom Lens
+节拍器	節拍器	メトロノーム	Metronome
+紧绑束带	緊綁束帶	しめつけバンド	Binding Band
+一般宝石	一般寶石	ノーマルジュエル	Normal Gem
+机变骰子	老千骰子	いかさまダイス	Loaded Dice
+拳击手套	拳擊手套	パンチグローブ	Punching Glove
+
+[Stats Rank]
+球根		きゅうこん	Absorb Bulb
+充电电池	充電電池	じゅうでんち	Cell Battery
+光苔		ひかりごけ	Luminous Moss
+雪球		ゆきだま	Snowball
+电气种子	電氣種子	エレキシード	Electric Seed
+青草种子	青草種子	グラスシード	Grassy Seed
+薄雾种子	薄霧種子	ミストシード	Misty Seed
+精神种子	精神種子	サイコシード	Psychic Seed
+弱点保险	弱點保險	じゃくてんほけん	Weakness Policy
+打空保险	打空保險	からぶりほけん	Blunder Policy
+胆怯球	膽怯球	ビビリだま 	Adrenaline Orb
+客房服务	客房服務	ルームサービス	Room Service
+爽喉喷雾	爽喉噴霧	のどスプレー	Throat Spray
+模仿香草	模仿香草	ものまねハーブ	Mirror Herb
+
+[Recovery]
+吃剩的东西	吃剩的東西	たべのこし	Leftovers
+白色香草		しろいハーブ	White Herb
+心灵香草	心靈香草	メンタルハーブ	Mental Herb
+贝壳之铃	貝殼之鈴	かいがらのすず	Shell Bell
+大根茎	大根莖	おおきなねっこ	Big Root
+
+[Somehow Effect]
+美丽空壳	美麗空殼	きれいなぬけがら	Shed Shell
+黑色铁球	黑色鐵球	くろいてっきゅう	Iron Ball
+黑色污泥		くろいヘドロ	Black Sludge
+紧缠钩爪	緊纏鈎爪	ねばりのかぎづめ	Grip Claw
+附着针	附著針	くっつきバリ	Sticky Barb
+冰冷岩石		つめたいいわ	Icy Rock
+沙沙岩石		さらさらいわ	Smooth Rock
+炽热岩石	熾熱岩石	あついいわ	Heat Rock
+潮湿岩石	潮濕岩石	しめったいわ	Damp Rock
+光之黏土		ひかりのねんど	Light Clay
+后攻之尾	後攻之尾	こうこうのしっぽ	Lagging Tail
+红线	紅線	あかいいと	Destiny Knot
+剧毒宝珠	劇毒寶珠	どくどくだま	Toxic Orb
+火焰宝珠	火焰寶珠	かえんだま	Flame Orb
+轻石	輕石	かるいし	Float Stone
+凸凸头盔	凸凸頭盔	ゴツゴツメット	Rocky Helmet
+红牌	紅牌	レッドカード	Red Card
+标靶	標靶	ねらいのまと	Ring Target
+逃脱按键	逃脫按鍵	だっしゅつボタン	Eject Button
+大地膜		グランドコート	Terrain Extender
+避难背包	避難背包	だっしゅつパック	Eject Pack
+万能伞	萬能傘	ばんのうがさ	Utility Umbrella
+
+[Type-enhancing]
+柔软沙子	柔軟沙子	やわらかいすな	Soft Sand	[Ground]
+硬石头	硬石頭	かたいいし	Hard Stone	[Rock]
+奇迹种子	奇跡種子	きせきのタネ	Miracle Seed	[Grass]
+黑色眼镜	黑色眼鏡	くろいメガネ	Black Glasses	[Dark]
+黑带	黑帶	くろおび	Black Belt	[Fighting]
+磁铁	磁鐵	じしゃく	Magnet	[Electric]
+神秘水滴		しんぴのしずく	Mystic Water	[Water]
+锐利鸟嘴	銳利鳥嘴	するどいくちばし	Sharp Beak	[Flying]
+毒针	毒針	どくバリ	Poison Barb	[Poison]
+不融冰		とけないこおり	Never-Melt Ice	[Ice]
+诅咒之符	詛咒之符	のろいのおふだ	Spell Tag	[Ghost]
+弯曲的汤匙	彎曲的湯匙	まがったスプーン	Twisted Spoon	[Psychic]
+木炭		もくたん	Charcoal	[Fire]
+龙之牙	龍之牙	りゅうのキバ	Dragon Fang	[Dragon]
+银粉	銀粉	ぎんのこな	Silver Powder	[Bug]
+金属膜	金屬膜	メタルコート	Metal Coat	[Steel]
+丝绸围巾	絲綢圍巾	シルクのスカーフ	Silk Scarf	[Normal]
+妖精之羽	妖精之羽	ようせいのハネ	Fairy Feather	[Fairy]
+[Berry]
+樱子果	櫻子果	クラボのみ	Cheri Berry	[Paralysis]
+零余果	零餘果	カゴのみ	Chesto Berry	[Sleep]
+桃桃果	桃桃果	モモンのみ	Pecha Berry	[Poison]
+莓莓果	莓莓果	チーゴのみ	Rawst Berry	[Burn]
+利木果	利木果	ナナシのみ	Aspear Berry	[Freeze]
+苹野果	蘋野果	ヒメリのみ	Leppa Berry	[PP]
+橙橙果	橙橙果	オレンのみ	Oran Berry	[HP]
+柿仔果	柿仔果	キーのみ	Persim Berry	[Confuse]
+木子果	木子果	ラムのみ	Lum Berry	[Status]
+文柚果	文柚果	オボンのみ	Sitrus Berry	[HP]	
+勿花果	勿花果	フィラのみ	Figy Berry	[HP]
+异奇果	異奇果	ウイのみ	Wiki Berry	[HP]
+芒芒果	芒芒果	マゴのみ	Mago Berry	[HP]
+乐芭果	樂芭果	バンジのみ	Aguav Berry	[HP]
+芭亚果	芭亞果	イアのみ	Iapapa Berry	[HP]	
+蔓莓果	蔓莓果	ズリのみ	Razz Berry	[HP]
+墨莓果	墨莓果	ブリーのみ	Bluk Berry
+蕉香果	蕉香果	ナナのみ	Nanab Berry	[HP]
+西梨果	西梨果	セシナのみ	Wepear Berry	
+凰梨果	凰梨果	パイルのみ	Pinap Berry	[HP]
+榴石果	榴石果	ザロクのみ	Pomeg Berry	[EV]
+藻根果	藻根果	ネコブのみ	Kelpsy Berry	[EV]
+比巴果	比巴果	タポルのみ	Qualot Berry	[EV]
+哈密果	哈密果	ロメのみ	Hondew Berry	[EV]
+萄葡果	萄葡果	ウブのみ	Grepa Berry	[EV]
+茄番果	茄番果	マトマのみ	Tamato Berry	[EV]	
+玉黍果	玉黍果	モコシのみ	Cornn Berry
+岳竹果	岳竹果	ゴスのみ	Magost Berry
+茸丹果	茸丹果	ラブタのみ	Rabuta Berry
+檬柠果	檬檸果	ノメルのみ	Nomel Berry
+刺角果	刺角果	ノワキのみ	Spelon Berry
+椰木果	椰木果	シーヤのみ	Pamtre Berry
+瓜西果	瓜西果	カイスのみ	Watmel Berry
+金枕果	金枕果	ドリのみ	Durin Berry
+靛莓果	靛莓果	ベリブのみ	Belue Berry
+枝荔果	枝荔果	チイラのみ	Liechi Berry	[Atk]
+龙睛果	龍睛果	リュガのみ	Ganlon Berry	[Def]
+沙鳞果	沙鱗果	カムラのみ	Salac Berry	[Spe]
+龙火果	龍火果	ヤタピのみ	Petaya Berry	[SpA]
+杏仔果	杏仔果	ズアのみ	Apicot Berry	[SpD]
+兰萨果	蘭薩果	サンのみ	Lansat Berry	[Critical]
+星桃果	星桃果	スターのみ	Starf Berry	[Stats]
+谜芝果	謎芝果	ナゾのみ	Enigma Berry	[HP]
+
+巧可果	巧可果	オッカのみ	Occa Berry	[Fire]
+千香果	千香果	イトケのみ	Passho Berry	[Water]
+烛木果	燭木果	ソクノのみ	Wacan Berry	[Electric]
+罗子果	羅子果	リンドのみ	Rindo Berry	[Grass]
+番荔果	番荔果	ヤチェのみ	Yache Berry	[Ice]
+莲蒲果	蓮蒲果	ヨプのみ	Chople Berry	[Fighting]
+通通果	通通果	ビアーのみ	Kebia Berry	[Poison]
+腰木果	腰木果	シュカのみ	Shuca Berry	[Ground]
+棱瓜果	棱瓜果	バコウのみ	Coba Berry	[Flying]
+福禄果	福祿果	ウタンのみ	Payapa Berry	[Psychic]
+扁樱果	扁櫻果	タンガのみ	Tanga Berry	[Bug]
+草蚕果	草蠶果	ヨロギのみ	Charti Berry	[Rock]
+佛柑果	佛柑果	カシブのみ	Kasib Berry	[Ghost]
+莓榴果	莓榴果	ハバンのみ	Haban Berry	[Dragon]
+刺耳果	刺耳果	ナモのみ	Colbur Berry	[Dark]
+霹霹果	霹霹果	リリバのみ	Babiri Berry	[Steel]
+灯浆果	燈漿果	ホズのみ	Chilan Berry	[Normal]
+奇秘果	奇秘果	ミクルのみ	Micle Berry	[Accuracy]
+释陀果	釋陀果	イバンのみ	Custap Berry	[Quick]
+嘉珍果	嘉珍果	ジャポのみ	Jaboca Berry	[Damage]
+雾莲果	霧蓮果	レンブのみ	Rowap Berry	[Damage]
+洛玫果	洛玫果	ロゼルのみ	Roseli Berry	[Fairy]
+亚开果	亞開果	アッキのみ	Kee Berry	[Def]
+香罗果	香羅果	タラプのみ	Maranga Berry	[SpD]
+花啤果	花啤果	ポフのみ	Hopo Berry	[PP]
+
+[Mega Stone]
+朱红色宝珠	朱紅色寶珠	べにいろのたま	Red Orb
+靛蓝色宝珠	靛藍色寶珠	あいいろのたま	Blue Orb
+妙蛙花进化石	妙蛙花進化石	フシギバナイト	Venusaurite
+喷火龙进化石X	噴火龍進化石Ｘ	リザードナイトX	Charizardite X
+喷火龙进化石Y	噴火龍進化石Ｙ	リザードナイトY	Charizardite Y
+水箭龟进化石	水箭龜進化石	カメックスナイト	Blastoisinite
+胡地进化石	胡地進化石	フーディナイト	Alakazite
+耿鬼进化石	耿鬼進化石	ゲンガナイト	Gengarite
+袋兽进化石	袋獸進化石	ガルーラナイト	Kangaskhanite
+凯罗斯进化石	凱羅斯進化石	カイロスナイト	Pinsirite
+暴鲤龙进化石	暴鯉龍進化石	ギャラドスナイト	Gyaradosite
+化石翼龙进化石	化石翼龍進化石	プテラナイト	Aerodactylite
+超梦进化石X	超夢進化石Ｘ	ミュウツナイトX	Mewtwonite X
+超梦进化石Y	超夢進化石Ｙ	ミュウツナイトY	Mewtwonite Y
+电龙进化石	電龍進化石	デンリュウナイト	Ampharosite
+巨钳螳螂进化石	巨鉗螳螂進化石	ハッサムナイト	Scizorite
+赫拉克罗斯进化石	赫拉克羅斯進化石	ヘラクロスナイト	Heracronite
+黑鲁加进化石	黑魯加進化石	ヘルガナイト	Houndoominite
+班基拉斯进化石	班基拉斯進化石	バンギラスナイト	Tyranitarite
+火焰鸡进化石	火焰雞進化石	バシャーモナイト	Blazikenite
+沙奈朵进化石	沙奈朵進化石	サーナイトナイト	Gardevoirite
+大嘴娃进化石	大嘴娃進化石	クチートナイト	Mawilite
+波士可多拉进化石	波士可多拉進化石	ボスゴドラナイト	Aggronite
+恰雷姆进化石	恰雷姆進化石	チャーレムナイト	Medichamite
+雷电兽进化石	雷電獸進化石	ライボルトナイト	Manectite
+诅咒娃娃进化石	詛咒娃娃進化石	ジュペッタナイト	Banettite
+阿勃梭鲁进化石	阿勃梭魯進化石	アブソルナイト	Absolite
+拉帝亚斯进化石	拉帝亞斯進化石	ラティアスナイト	Latiasite
+拉帝欧斯进化石	拉帝歐斯進化石	ラティオスナイト	Latiosite
+烈咬陆鲨进化石	烈咬陸鯊進化石	ガブリアスナイト	Garchompite
+路卡利欧进化石	路卡利歐進化石	ルカリオナイト	Lucarionite
+暴雪王进化石	暴雪王進化石	ユキノオナイト	Abomasite
+大针蜂进化石	大針蜂進化石	スピアナイト	Beedrillite
+大比鸟进化石	大比鳥進化石	ピジョットナイト	Pidgeotite
+呆壳兽进化石	呆殼獸進化石	ヤドランナイト	Slowbronite
+大钢蛇进化石	大鋼蛇進化石	ハガネールナイト	Steelixite
+蜥蜴王进化石	蜥蜴王進化石	ジュカインナイト	Sceptilite
+巨沼怪进化石	巨沼怪進化石	ラグラージナイト	Swampertite
+勾魂眼进化石	勾魂眼進化石	ヤミラミナイト	Sablenite
+巨牙鲨进化石	巨牙鯊進化石	サメハダナイト	Sharpedonite
+喷火驼进化石	噴火駝進化石	バクーダナイト	Cameruptite
+七夕青鸟进化石	七夕青鳥進化石	チルタリスナイト	Altarianite
+冰鬼护进化石	冰鬼護進化石	オニゴーリナイト	Glalitite
+暴飞龙进化石	暴飛龍進化石	ボーマンダナイト	Salamencite
+巨金怪进化石	巨金怪進化石	メタグロスナイト	Metagrossite
+长耳兔进化石	長耳兔進化石	ミミロップナイト	Lopunnite
+艾路雷朵进化石	艾路雷朵進化石	エルレイドナイト	Galladite
+差不多娃娃进化石	差不多娃娃進化石	タブンネナイト	Audinite
+蒂安希进化石	蒂安希進化石	ディアンシナイト	Diancite
+皮可西进化石	皮可西進化石	ピクシナイト	Clefablite
+大食花进化石	大食花進化石	ウツボットナイト	Victreebelite
+宝石海星进化石	寶石海星進化石	スターミナイト	Starminite
+快龙进化石	快龍進化石	カイリュナイト	Dragoninite
+大竺葵进化石	大竺葵進化石	メガニウムナイト	Meganiumite
+大力鳄进化石	大力鱷進化石	オーダイルナイト	Feraligite
+盔甲鸟进化石	盔甲鳥進化石	エアームドナイト	Skarmorite
+雪妖女进化石	雪妖女進化石	ユキメノコナイト	Froslassite
+炎武王进化石	炎武王進化石	エンブオナイト	Emboarite
+龙头地鼠进化石	龍頭地鼠進化石	ドリュウズナイト	Excadrite
+蜈蚣王进化石	蜈蚣王進化石	ペンドラナイト	Scolipite
+头巾混混进化石	頭巾混混進化石	ズルズキナイト	Scraftinite
+麻麻鳗鱼王进化石	麻麻鰻魚王進化石	シビルドナイト	Eelektrossite
+水晶灯火灵进化石	水晶燈火靈進化石	シャンデラナイト	Chandelurite
+布里卡隆进化石	布里卡隆進化石	ブリガロナイト	Chesnaughtite
+妖火红狐进化石	妖火紅狐進化石	マフォクシナイト	Delphoxite
+甲贺忍蛙进化石	甲賀忍蛙進化石	ゲッコウガナイト	Greninjite
+火炎狮进化石	火炎獅進化石	カエンジシナイト	Pyroarite
+花叶蒂进化石	花葉蒂進化石	フラエッテナイト	Floettite
+乌贼王进化石	烏賊王進化石	カラマネナイト	Malamarite
+龟足巨铠进化石	龜足巨鎧進化石	ガメノデスナイト	Barbaracite
+毒藻龙进化石	毒藻龍進化石	ドラミドナイト	Dragalgite
+摔角鹰人进化石	摔角鷹人進化石	ルチャブルナイト	Hawluchanite
+基格尔德进化石	基格爾德進化石	ジガルデナイト	Zygardite
+老翁龙进化石	老翁龍進化石	ジジーロナイト	Drampanite
+列阵兵进化石	列陣兵進化石	タイレーツナイト	Falinksite
+雷丘进化石X	雷丘進化石X	ライチュウナイトX	Raichunite X
+雷丘进化石Y	雷丘進化石Y	ライチュウナイトY	Raichunite Y
+风铃铃进化石	風鈴鈴進化石	チリーンナイト	Chimechite
+阿勃梭鲁进化石Z	阿勃梭魯進化石Z	アブソルナイトZ	Abosolite Z
+姆克鹰进化石	姆克鷹進化石	ムクホークナイト	Staraptite
+路卡利欧进化石Z	路卡利歐進化石Z	ルカリオナイトZ	Lucarionite Z
+席多蓝恩进化石	席多藍恩進化石	ヒードラナイト	Heatranite
+达克莱伊进化石	達克萊伊進化石	ダークライナイト	Darkranite
+泥偶巨人进化石	泥偶巨人進化石	ゴルーグナイト	Golurkite
+超能妙喵进化石	超能妙喵進化石	ニャオニクスナイト	Meowsticite
+好胜毛蟹进化石	好勝毛蟹進化石	ケケンカニナイト	Crabominite
+具甲武者进化石	具甲武者進化石	グソクムシャナイト	Golisopite
+玛机雅娜进化石	瑪機雅娜進化石	マギアナイト	Magearnite
+捷拉奥拉进化石	捷拉奧拉進化石	ゼラオラナイト	Zeraorite
+狠辣椒进化石	狠辣椒進化石	スコヴィラナイト	Scovillainite
+晶光花进化石	晶光花進化石	キラフロルナイト	Glimmoranite
+米立龙进化石	米立龍進化石	シャリタツナイト	Tatsugirinite
+戟脊龙进化石	戟脊龍進化石	セグレイブナイト	Baxcalibrite
+
+[Plate]
+火球石板		ひのたまプレート	Flame Plate	[Fire]
+水滴石板		しずくプレート	Splash Plate	[Water]
+雷电石板	雷電石板	いかずちプレート	Zap Plate	[Electric]
+碧绿石板	碧綠石板	みどりのプレート	Meadow Plate	[Grass]
+冰柱石板		つららのプレート	Icicle Plate	[Ice]
+拳头石板	拳頭石板	こぶしのプレート	Fist Plate	[Fighting]
+剧毒石板	劇毒石板	もうどくプレート	Toxic Plate	[Poison]
+大地石板		だいちのプレート	Earth Plate	[Ground]
+蓝天石板	藍天石板	あおぞらプレート	Sky Plate	[Flying]
+神奇石板		ふしぎのプレート	Mind Plate	[Psychic]
+玉虫石板	玉蟲石板	たまむしプレート	Insect Plate	[Bug]
+岩石石板		がんせきプレート	Stone Plate	[Rock]
+妖怪石板		もののけプレート	Spooky Plate	[Ghost]
+龙之石板	龍之石板	りゅうのプレート	Draco Plate	[Dragon]
+恶颜石板	惡顏石板	こわもてプレート	Dread Plate	[Dark]
+钢铁石板	鋼鐵石板	こうてつプレート	Iron Plate	[Steel]
+妖精石板		せいれいプレート	Pixie Plate	[Fairy]
+
+[Exclusive]
+电气球	電氣球	でんきだま	Light Ball
+吉利拳		ラッキーパンチ	Lucky Punch	[Critical]
+粗骨头	粗骨頭	ふといホネ	Thick Club
+大葱	大蔥	ながねぎ	Leek
+金属粉	金屬粉	メタルパウダー	Metal Powder
+速度粉		スピードパウダー	Quick Powder
+心之水滴		こころのしずく	Soul Dew
+深海之牙		しんかいのキバ	Deep Sea Tooth
+深海鳞片	深海鱗片	しんかいのウロコ	Deep Sea Scale
+金刚宝珠	金剛寶珠	こんごうだま	Adamant Orb
+白玉宝珠	白玉寶珠	しらたま	Lustrous Orb
+白金宝珠	白金寶珠	はっきんだま	Griseous Orb
+水流卡带	水流卡帶	アクアカセット	Douse Drive
+闪电卡带	閃電卡帶	イナズマカセット	Shock Drive
+火焰卡带	火焰卡帶	ブレイズカセット	Burn Drive
+冰冻卡带	冰凍卡帶	フリーズカセット	Chill Drive
+火焰存储碟	火焰記憶碟	ファイヤーメモリ	Fire Memory
+清水存储碟	清水記憶碟	ウオーターメモリ	Water Memory
+青草存储碟	青草記憶碟	グラスメモリ	Grass Memory
+电子存储碟	電子記憶碟	エレクトロメモリ	Electric Memory
+冰雪存储碟	冰雪記憶碟	アイスメモリ	Ice Memory
+战斗存储碟	戰鬥記憶碟	ファイトメモリ	Fighting Memory
+毒存储碟	毒記憶碟	ポイズンメモリ	Poison Memory
+大地存储碟	大地記憶碟	グラウンドメモリ	Ground Memory
+飞翔存储碟	飛翔記憶碟	フライングメモリ	Flying Memory
+精神存储碟	精神記憶碟	サイキックメモリ	Psychic Memory
+虫子存储碟	蟲子記憶碟	バグメモリ	Bug Memory
+岩石存储碟	岩石記憶碟	ロックメモリ	Rock Memory
+幽灵存储碟	幽靈記憶碟	ゴーストメモリ	Ghost Memory
+龙存储碟	龍記憶碟	ドラゴンメモリ	Dragon Memory
+黑暗存储碟	黑暗記憶碟	ダークメモリ	Dark Memory
+钢铁存储碟	鋼鐵記憶碟	スチールメモリ	Steel Memory
+妖精存储碟	妖精記憶碟	フェアリーメモリ	Fairy Memory
+大金刚宝玉	大金剛寶玉	だいこんごうだま	Adamant Crystal
+大白宝玉	大白寶玉	だいしらたま	Lustrous Globe
+大白金宝玉	大白金寶玉	だいはっきんだま	Griseous Core
+腐朽的剑	腐朽的劍	くちたけん	Rusted Sword
+腐朽的盾	腐朽的盾	くちたたて	Rusted Shield
+驱劲能量	驅勁能量	ブーストエナジー	Booster Energy
+水井面具	水井面具	いどのめん	Wellspring Mask
+火灶面具	火灶面具	かまどのめん	Hearthflame Mask
+础石面具	礎石面具	いしずえのめん	Cornerstone Mask
+
+[Z-Crystal]
+一般Z		ノーマルZ	Normalium Z
+火Z		ホノオZ	Firium Z
+水Z		ミズZ	Waterium Z
+电Z	電Z	デンキZ	Electrium Z
+草Z		クサZ	Grassium Z
+冰Z		コオリZ	Icium Z
+格斗Z	格鬥Z	カクトウZ	Fightinium Z
+毒Z		ドクZ	Poisonium Z
+地面Z		ジメンZ	Groundium Z
+飞行Z	飛行Z	ヒコウZ	Flyinium Z
+超能力Z		エスパーZ	Psychium Z
+虫Z	蟲Z	ムシZ	Buginium Z
+岩石Z		イワZ	Rockium Z
+幽灵Z	幽靈Z	ゴーストZ	Ghostium Z
+龙Z	龍Z	ドラゴンZ	Dragonium Z
+恶Z	惡Z	アクZ	Darkinium Z
+钢Z	鋼Z	ハガネZ	Steelium Z
+妖精Z		フェアリーZ	Fairium Z
+皮卡丘Z		ピカチュウZ	Pikanium Z
+智皮卡Z		サトピカZ	Pikashunium Z
+阿罗雷Z	阿羅雷Z	アロライZ	Aloraichium Z
+伊布Z		イーブイZ	Eevium Z
+卡比兽Z	卡比獸Z	カビゴンZ	Snorlium Z
+梦幻Z	夢幻Z	ミュウZ	Mewnium Z
+狙射树枭Z	狙射樹梟Z	ジュナイパーZ	Decidium Z
+炽焰咆哮虎Z	熾焰咆哮虎Z	ガオガエンZ	Incinium Z
+西狮海壬Z	西獅海壬Z	アシレーヌZ	Primarium Z
+卡璞Z		カプZ	Tapunium Z
+玛夏多Z	瑪夏多Z	マーシャドーZ	Marshadium Z
+索尔迦雷欧Z	索爾迦雷歐Z	ソルガレオZ	Solganium Z
+露奈雅拉Z	露奈雅拉Z	ルナアーラZ	Lunalium Z
+究极奈克洛Z	究極奈克洛Z	ウルトラネクロZ	Ultranecrozium Z
+谜拟QZ	謎擬QZ	ミミッキュZ	Mimikium Z
+鬃岩狼人Z	鬃岩狼人Z	ルガルガンZ	Lycanium Z
+杖尾鳞甲龙Z	杖尾鱗甲龍Z	ジャラランガZ	Kommonium Z
+
+[Other]
+龙之鳞片	龍之鱗片	りゅうのウロコ	Dragon Scale
+护符金币	護符金幣	おまもりこばん	Amulet Coin
+洁净之符	潔淨之符	きよめのおふだ	Cleanse Tag
+烟雾球	煙霧球	けむりだま	Smoke Ball
+不变之石	不變之石	かわらずのいし	Everstone
+幸运蛋	幸運蛋	しあわせタマゴ	Lucky Egg
+升级数据	升級資料	アップグレード	Up-Grade
+强制锻炼器	強制鍛鍊器	きょうせいギプス	Macho Brace
+安抚之铃	安撫之鈴	やすらぎのすず	Soothe Bell
+海潮薰香		うしおのおこう	Sea Incense
+悠闲薰香	悠閒薰香	のんきのおこう	Lax Incense
+红色头巾	紅色頭巾	あかいバンダナ	Red Scarf
+蓝色头巾	藍色頭巾	あおいバンダナ	Blue Scarf
+粉红头巾	粉紅頭巾	ピンクのバンダナ	Pink Scarf
+绿色头巾	綠色頭巾	みどりのバンダナ	Green Scarf
+黄色头巾	黃色頭巾	きいろのバンダナ	Yellow Scarf
+奇异薰香	奇異薰香	あやしいおこう	Odd Incense
+岩石薰香		がんせきおこう	Rock Incense
+饱腹薰香	飽腹薰香	まんぷくおこう	Full Incense
+涟漪薰香	漣漪薰香	さざなみのおこう	Wave Incense
+花朵薰香		おはなのおこう	Rose Incense
+幸运薰香	幸運薰香	こううんのおこう	Luck Incense
+洁净薰香	潔淨薰香	きよめのおこう	Pure Incense
+护具	護具	プロテクター	Protector
+电力增幅器	電力增幅器	エレキブースター	Electirizer
+熔岩增幅器		マグマブースター	Magmarizer
+可疑补丁	可疑修正檔	あやしいパッチ	Dubious Disc
+灵界之布	靈界之布	れいかいのぬの	Reaper Cloth
+浑圆之石	渾圓之石	まんまるいし	Oval Stone
+力量护腕	力量護腕	パワーリスト	Power Bracer
+力量腰带	力量腰帶	パワーベルト	Power Belt
+力量镜	力量鏡	パワーレンズ	Power Lens
+力量束带	力量束帶	パワーバンド	Power Band
+力量护踝	力量護踝	パワーアンクル	Power Anklet
+力量负重	力量負重	パワーウエイト	Power Weight
+美丽鳞片	美麗鱗片	きれいなウロコ	Prism Scale
+泡沫奶油		ホイップポップ	Whipped Dream
+香袋		においぶくろ	Sachet
+日之石		たいようのいし	Sun Stone
+月之石		つきのいし	Moon Stone
+火之石		ほのおのいし	Fire Stone
+雷之石		かみなりのいし	Thunder Stone
+水之石		みずのいし	Water Stone
+叶之石	葉之石	リーフのいし	Leaf Stone
+光之石		ひかりのいし	Shiny Stone
+暗之石		やみのいし	Dusk Stone
+觉醒之石	覺醒之石	めざめいし	Dawn Stone
+冰之石		こおりのいし	Ice Stone
+酸酸苹果	酸酸蘋果	すっぱいりんご	Tart Apple
+甜甜苹果	甜甜蘋果	あまーいりんご	Sweet Apple
+破裂的茶壶	破裂的茶壺	われたポット	Cracked Pot
+缺损的茶壶	缺損的茶壺	かけたポット	Chipped Pot
+伽勒豆蔻手环	伽勒荳蔻手環	ガラナツブレス	Galarica Cuff
+伽勒豆蔻花圈	伽勒荳蔻花圈	ガラナツリース	Galarica Wreath
+草莓糖饰	草莓糖飾	いちごアメざいく	Strawberry Sweet
+爱心糖饰	愛心糖飾	ハートアメざいく	Love Sweet
+野莓糖饰	野莓糖飾	ベリーアメざいく	Berry Sweet
+幸运草糖饰	幸運草糖飾	よつばアメざいく	Clover Sweet
+花朵糖饰	花朵糖飾	おはなアメざいく	Flower Sweet
+星星糖饰	星星糖飾	スターアメざいく	Star Sweet
+蝴蝶结糖饰	蝴蝶結糖飾	リボンアメざいく	Ribbon Sweet
+联系绳	聯繫绳	つながりのヒモ	Linking Cord
+黑奇石	黑奇石	くろのきせき	Black Augurite
+泥炭块	泥炭塊	ピートブロック	Peat Block
+庆祝之铠	慶祝之鎧	イワイノヨロイ	Auspicious Armor
+咒术之铠	詛咒之鎧	ノロイノヨロイ	Malicious Armor
+蜜汁苹果	蜜汁蘋果	みついりりんご	Syrupy Apple
+凡作茶碗	凡作茶碗	ボンサクのちゃわん	Unremarkable Teacup
+杰作茶碗	傑作茶碗	ケッサクのちゃわん	Masterpiece Teacup
+复合金属	複合金屬	ふくごうきんぞく	Metal Alloy
+
+
+
+火之宝石	火之寶石	ほのおのジュエル	Fire Gem
+水之宝石	水之寶石	みずのジュエル	Water Gem
+电之宝石	電之寶石	でんきのジュエル	Electric Gem
+草之宝石	草之寶石	くさのジュエル	Grass Gem
+冰之宝石	冰之寶石	こおりのジュエル	Ice Gem
+格斗宝石	格鬥寶石	かくとうジュエル	Fighting Gem
+毒之宝石	毒之寶石	どくのジュエル	Poison Gem
+地面宝石	地面寶石	じめんのジュエル	Ground Gem
+飞行宝石	飛行寶石	ひこうのジュエル	Flying Gem
+超能力宝石	超能力寶石	エスパージュエル	Psychic Gem
+虫之宝石	蟲之寶石	むしのジュエル	Bug Gem
+岩石宝石	岩石寶石	いわのジュエル	Rock Gem
+幽灵宝石	幽靈寶石	ゴーストジュエル	Ghost Gem
+龙之宝石	龍之寶石	ドラゴンジュエル	Dragon Gem
+恶之宝石	惡之寶石	あくのジュエル	Dark Gem
+钢之宝石	鋼之寶石	はがねのジュエル	Steel Gem
+
+金珠		きんのたま	Nugget
+贵重骨头	貴重骨頭	きちょうなホネ	Rare Bone
+美丽之羽	美麗之羽	きれいなハネ	Pretty Wing
+芳香蘑菇		かおるキノコ	Balm Mushroom
+巨大金珠		でかいきんのたま	Big Nugget
+丸子珍珠		おだんごしんじゅ	Pearl String
+彗星碎片		すいせいのかけら	Comet Shard
+小竹笋	小竹筍	ちいさなタケノコ	Tiny Bamboo Shoot
+大竹笋	大竹筍	おおきなタケノコ	Big Bamboo Shoot
+

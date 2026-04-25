@@ -1,0 +1,935 @@
+拍击	拍擊	はたく	Pound	Écras'Face	Pfund	Botta	Destructor	막치기
+空手劈	空手劈	からてチョップ	Karate Chop	Poing-Karaté	Karateschlag	Colpokarate	Golpe Kárate	태권당수
+连环巴掌	連環巴掌	おうふくビンタ	Double Slap	Torgnoles	Duplexhieb	Doppiasberla	Doble Bofetón	연속뺨치기
+连续拳	連續拳	れんぞくパンチ	Comet Punch	Poing Comète	Kometenhieb	Cometapugno	Puño Cometa	연속펀치
+百万吨重拳	百萬噸重拳	メガトンパンチ	Mega Punch	Ultimapoing	Megahieb	Megapugno	Megapuño	메가톤펀치
+聚宝功	聚寶功	ネコにこばん	Pay Day	Jackpot	Zahltag	Giornopaga	Día de Pago	고양이돈받기
+火焰拳	火焰拳	ほのおのパンチ	Fire Punch	Poing de Feu	Feuerschlag	Fuocopugno	Puño Fuego	불꽃펀치
+冰冻拳	冰凍拳	れいとうパンチ	Ice Punch	Poing-Glace	Eishieb	Gelopugno	Puño Hielo	냉동펀치
+雷电拳	雷電拳	かみなりパンチ	Thunder Punch	Poing-Éclair	Donnerschlag	Tuonopugno	Puño Trueno	번개펀치
+抓	抓	ひっかく	Scratch	Griffe	Kratzer	Graffio	Arañazo	할퀴기
+夹住	夾住	はさむ	Vise Grip	Force Poigne	Klammer	Presa	Agarre	찝기
+断头钳	斷頭鉗	ハサミギロチン	Guillotine	Guillotine	Guillotine	Ghigliottina	Guillotina	가위자르기
+旋风刀	旋風刀	かまいたち	Razor Wind	Coupe-Vent	Klingensturm	Ventagliente	Viento Cortante	칼바람
+剑舞	劍舞	つるぎのまい	Swords Dance	Danse-Lames	Schwerttanz	Danzaspada	Danza Espada	칼춤
+居合斩	居合斬	いあいぎり	Cut	Coupe	Zerschneider	Taglio	Corte	풀베기
+起风	起風	かぜおこし	Gust	Tornade	Windstoß	Raffica	Tornado	바람일으키기
+翅膀攻击	翅膀攻擊	つばさでうつ	Wing Attack	Cru-Aile	Flügelschlag	Attacco d'Ala	Ataque Ala	날개치기
+吹飞	吹飛	ふきとばし	Whirlwind	Cyclone	Wirbelwind	Turbine	Remolino	날려버리기
+飞翔	飛翔	そらをとぶ	Fly	Vol	Fliegen	Volo	Vuelo	공중날기
+绑紧	綁緊	しめつける	Bind	Étreinte	Klammergriff	Legatutto	Atadura	조이기
+摔打	摔打	たたきつける	Slam	Souplesse	Slam	Schianto	Atizar	힘껏치기
+藤鞭	藤鞭	つるのムチ	Vine Whip	Fouet Lianes	Rankenhieb	Frustata	Látigo Cepa	덩굴채찍
+踩踏	踩踏	ふみつけ	Stomp	Écrasement	Stampfer	Pestone	Pisotón	짓밟기
+二连踢	二連踢	にどげり	Double Kick	Double Pied	Doppelkick	Doppiocalcio	Doble Patada	두번치기
+百万吨重踢	百萬噸重踢	メガトンキック	Mega Kick	Ultimawashi	Megakick	Megacalcio	Megapatada	메가톤킥
+飞踢	飛踢	とびげり	Jump Kick	Pied Sauté	Sprungkick	Calciosalto	Patada Salto	점프킥
+回旋踢	迴旋踢	まわしげり	Rolling Kick	Mawashi Geri	Fegekick	Calciorullo	Patada Giro	돌려차기
+泼沙	潑沙	すなかけ	Sand Attack	Jet de Sable	Sandwirbel	Turbosabbia	Ataque Arena	모래뿌리기
+头锤	頭錘	ずつき	Headbutt	Coup d'Boule	Kopfnuss	Bottintesta	Golpe Cabeza	박치기
+角撞	角撞	つのでつく	Horn Attack	Koud'Korne	Hornattacke	Incornata	Cornada	뿔찌르기
+乱击	亂擊	みだれづき	Fury Attack	Furie	Furienschlag	Furia	Ataque Furia	마구찌르기
+角钻	角鑽	つのドリル	Horn Drill	Empal'Korne	Hornbohrer	Perforcorno	Perforador	뿔드릴
+撞击	撞擊	たいあたり	Tackle	Charge	Tackle	Azione	Placaje	몸통박치기
+泰山压顶	泰山壓頂	のしかかり	Body Slam	Plaquage	Bodyslam	Corposcontro	Golpe Cuerpo	누르기
+紧束	緊束	まきつく	Wrap	Ligotage	Wickel	Avvolgibotta	Constricción	김밥말이
+猛撞	猛撞	とっしん	Take Down	Bélier	Bodycheck	Riduttore	Derribo	돌진
+大闹一番	大鬧一番	あばれる	Thrash	Mania	Fuchtler	Colpo	Golpe	난동부리기
+舍身冲撞	捨身衝撞	すてみタックル	Double-Edge	Damoclès	Risikotackle	Sdoppiatore	Doble Filo	이판사판태클
+摇尾巴	搖尾巴	しっぽをふる	Tail Whip	Mimi-Queue	Rutenschlag	Colpocoda	Látigo	꼬리흔들기
+毒针	毒針	どくばり	Poison Sting	Dard-Venin	Giftstachel	Velenospina	Picotazo Ven	독침
+双针	雙針	ダブルニードル	Twineedle	Double-Dard	Duonadel	Doppio Ago	Doble Ataque	더블니들
+飞弹针	飛彈針	ミサイルばり	Pin Missile	Dard-Nuée	Nadelrakete	Missilspillo	Pin Misil	바늘미사일
+瞪眼	瞪眼	にらみつける	Leer	Groz'Yeux	Silberblick	Fulmisguardo	Malicioso	째려보기
+咬住	咬住	かみつく	Bite	Morsure	Biss	Morso	Mordisco	물기
+叫声	叫聲	なきごえ	Growl	Rugissement	Heuler	Ruggito	Gruñido	울음소리
+吼叫	吼叫	ほえる	Roar	Hurlement	Brüller	Boato	Rugido	울부짖기
+唱歌	唱歌	うたう	Sing	Berceuse	Gesang	Canto	Canto	노래하기
+超音波	超音波	ちょうおんぱ	Supersonic	Ultrason	Superschall	Supersuono	Supersónico	초음파
+音爆	音爆	ソニックブーム	Sonic Boom	Sonicboom	Ultraschall	Sonicboom	Bomba Sónica	소닉붐
+定身法	定身法	かなしばり	Disable	Entrave	Aussetzer	Inibitore	Anulación	사슬묶기
+溶解液	溶解液	ようかいえき	Acid	Acide	Säure	Acido	Ácido	용해액
+火花	火花	ひのこ	Ember	Flammèche	Glut	Braciere	Ascuas	불꽃세례
+喷射火焰	噴射火焰	かえんほうしゃ	Flamethrower	Lance-Flammes	Flammenwurf	Lanciafiamme	Lanzallamas	화염방사
+白雾	白霧	しろいきり	Mist	Brume	Weißnebel	Nebbia	Neblina	흰안개
+水枪	水槍	みずでっぽう	Water Gun	Pistolet à O	Aquaknarre	Pistolacqua	Pistola Agua	물대포
+水炮	水炮	ハイドロポンプ	Hydro Pump	Hydrocanon	Hydropumpe	Idropompa	Hidrobomba	하이드로펌프
+冲浪	衝浪	なみのり	Surf	Surf	Surfer	Surf	Surf	파도타기
+冰冻光束	冰凍光束	れいとうビーム	Ice Beam	Laser Glace	Eisstrahl	Geloraggio	Rayo Hielo	냉동빔
+暴风雪	暴風雪	ふぶき	Blizzard	Blizzard	Blizzard	Bora	Ventisca	눈보라
+幻象光线	幻象光線	サイケこうせん	Psybeam	Rafale Psy	Psystrahl	Psicoraggio	Psicorrayo	환상빔
+泡沫光线	泡沫光線	バブルこうせん	Bubble Beam	Bulles d'O	Blubbstrahl	Bollaraggio	Rayo Burbuja	거품광선
+极光束	極光束	オーロラビーム	Aurora Beam	Onde Boréale	Aurorastrahl	Raggiaurora	Rayo Aurora	오로라빔
+破坏光线	破壞光線	はかいこうせん	Hyper Beam	Ultralaser	Hyperstrahl	Iper Raggio	Hiperrayo	파괴광선
+啄	啄	つつく	Peck	Picpic	Schnabel	Beccata	Picotazo	쪼기
+啄钻	啄鑽	ドリルくちばし	Drill Peck	Bec Vrille	Bohrschnabel	Perforbecco	Pico Taladro	회전부리
+地狱翻滚	地獄翻滾	じごくぐるま	Submission	Sacrifice	Überroller	Sottomissione	Sumisión	지옥의바퀴
+踢倒	踢倒	けたぐり	Low Kick	Balayage	Fußkick	Colpo Basso	Patada Baja	안다리걸기
+双倍奉还	雙倍奉還	カウンター	Counter	Riposte	Konter	Contrattacco	Contraataque	카운터
+地球上投	地球上投	ちきゅうなげ	Seismic Toss	Frappe Atlas	Geowurf	Movim. Sismico	Mov. Sísmico	지구던지기
+怪力	怪力	かいりき	Strength	Force	Stärke	Forza	Fuerza	괴력
+吸取	吸取	すいとる	Absorb	Vol-Vie	Absorber	Assorbimento	Absorber	흡수
+超级吸取	超級吸取	メガドレイン	Mega Drain	Méga-Sangsue	Megasauger	Megassorbimento	Megaagotar	메가드레인
+寄生种子	寄生種子	やどりぎのタネ	Leech Seed	Vampigraine	Egelsamen	Parassiseme	Drenadoras	씨뿌리기
+生长	生長	せいちょう	Growth	Croissance	Wachstum	Crescita	Desarrollo	성장
+飞叶快刀	飛葉快刀	はっぱカッター	Razor Leaf	Tranch'Herbe	Rasierblatt	Foglielama	Hoja Afilada	잎날가르기
+日光束	日光束	ソーラービーム	Solar Beam	Lance-Soleil	Solarstrahl	Solarraggio	Rayo Solar	솔라빔
+毒粉	毒粉	どくのこな	Poison Powder	Poudre Toxik	Giftpuder	Velenpolvere	Polvo Veneno	독가루
+麻痹粉	麻痺粉	しびれごな	Stun Spore	Para-Spore	Stachelspore	Paralizzante	Paralizador	저리가루
+催眠粉	催眠粉	ねむりごな	Sleep Powder	Poudre Dodo	Schlafpuder	Sonnifero	Somnífero	수면가루
+花瓣舞	花瓣舞	はなびらのまい	Petal Dance	Danse-Fleur	Blättertanz	Petalodanza	Danza Pétalo	꽃잎댄스
+吐丝	吐絲	いとをはく	String Shot	Sécrétion	Fadenschuss	Millebave	Disparo Demora	실뿜기
+龙之怒	龍之怒	りゅうのいかり	Dragon Rage	Draco-Rage	Drachenwut	Ira di Drago	Furia Dragón	용의분노
+火焰旋涡	火焰旋渦	ほのおのうず	Fire Spin	Danse Flamme	Feuerwirbel	Turbofuoco	Giro Fuego	회오리불꽃
+电击	電擊	でんきショック	Thunder Shock	Éclair	Donnerschock	Tuonoshock	Impactrueno	전기쇼크
+十万伏特	十萬伏特	10まんボルト	Thunderbolt	Tonnerre	Donnerblitz	Fulmine	Rayo	10만볼트
+电磁波	電磁波	でんじは	Thunder Wave	Cage-Éclair	Donnerwelle	Tuononda	Onda Trueno	전기자석파
+打雷	打雷	かみなり	Thunder	Fatal-Foudre	Donner	Tuono	Trueno	번개
+落石	落石	いわおとし	Rock Throw	Jet-Pierres	Steinwurf	Sassata	Lanzarrocas	돌떨구기
+地震	地震	じしん	Earthquake	Séisme	Erdbeben	Terremoto	Terremoto	지진
+地裂	地裂	じわれ	Fissure	Abîme	Geofissur	Abisso	Fisura	땅가르기
+挖洞	挖洞	あなをほる	Dig	Tunnel	Schaufler	Fossa	Excavar	구멍파기
+剧毒	劇毒	どくどく	Toxic	Toxik	Toxin	Tossina	Tóxico	맹독
+念力	念力	ねんりき	Confusion	Choc Mental	Konfusion	Confusione	Confusión	염동력
+精神强念	精神強念	サイコキネシス	Psychic	Psyko	Psychokinese	Psichico	Psíquico	사이코키네시스
+催眠术	催眠術	さいみんじゅつ	Hypnosis	Hypnose	Hypnose	Ipnosi	Hipnosis	최면술
+瑜伽姿势	瑜伽姿勢	ヨガのポーズ	Meditate	Yoga	Meditation	Meditazione	Meditación	요가포즈
+高速移动	高速移動	こうそくいどう	Agility	Hâte	Agilität	Agilità	Agilidad	고속이동
+电光一闪	電光一閃	でんこうせっか	Quick Attack	Vive-Attaque	Ruckzuckhieb	Attacco Rapido	Ataque Rápido	전광석화
+愤怒	憤怒	いかり	Rage	Frénésie	Raserei	Ira	Furia	분노
+瞬间移动	瞬間移動	テレポート	Teleport	Téléport	Teleport	Teletrasporto	Teletransporte	순간이동
+黑夜魔影	黑夜魔影	ナイトヘッド	Night Shade	Ombre Nocturne	Nachtnebel	Ombra Notturna	Tinieblas	나이트헤드
+模仿	模仿	ものまね	Mimic	Copie	Mimikry	Mimica	Mimético	흉내내기
+刺耳声	刺耳聲	いやなおと	Screech	Grincement	Kreideschrei	Stridio	Chirrido	싫은소리
+影子分身	影子分身	かげぶんしん	Double Team	Reflet	Doppelteam	Doppioteam	Doble Equipo	그림자분신
+自我再生	自我再生	じこさいせい	Recover	Soin	Genesung	Ripresa	Recuperación	HP회복
+变硬	變硬	かたくなる	Harden	Armure	Härtner	Rafforzatore	Fortaleza	단단해지기
+变小	變小	ちいさくなる	Minimize	Lilliput	Komprimator	Minimizzato	Reducción	작아지기
+烟幕	煙幕	えんまく	Smokescreen	Brouillard	Rauchwolke	Muro di Fumo	Pantalla de Humo	연막
+奇异之光	奇異之光	あやしいひかり	Confuse Ray	Onde Folie	Konfustrahl	Stordiraggio	Rayo Confuso	이상한빛
+缩入壳中	縮入殼中	からにこもる	Withdraw	Repli	Panzerschutz	Ritirata	Refugio	껍질에숨기
+变圆	變圓	まるくなる	Defense Curl	Boul'Armure	Einigler	Ricciolscudo	Rizo Defensa	웅크리기
+屏障	屏障	バリアー	Barrier	Bouclier	Barriere	Barriera	Barrera	배리어
+光墙	光牆	ひかりのかべ	Light Screen	Mur Lumière	Lichtschild	Schermoluce	Pantalla de Luz	빛의장막
+黑雾	黑霧	くろいきり	Haze	Buée Noire	Dunkelnebel	Nube	Niebla	흑안개
+反射壁	反射壁	リフレクター	Reflect	Protection	Reflektor	Riflesso	Reflejo	리플렉터
+聚气	聚氣	きあいだめ	Focus Energy	Puissance	Energiefokus	Focalenergia	Foco Energía	기충전
+忍耐	忍耐	がまん	Bide	Patience	Geduld	Pazienza	Venganza	참기
+挥指	揮指	ゆびをふる	Metronome	Métronome	Metronom	Metronomo	Metrónomo	손가락흔들기
+鹦鹉学舌	鸚鵡學舌	オウムがえし	Mirror Move	Mimique	Spiegeltrick	Speculmossa	Mov. Espejo	따라하기
+自爆	自爆	じばく	Self-Destruct	Destruction	Finale	Autodistruzione	Autodestrucción	자폭
+炸蛋	炸蛋	タマゴばくだん	Egg Bomb	Bomb'Œuf	Eierbombe	Uovobomba	Bomba Huevo	알폭탄
+舌舔	舌舔	したでなめる	Lick	Léchouille	Schlecker	Leccata	Lengüetazo	핥기
+浊雾	濁霧	スモッグ	Smog	Purédpois	Smog	Smog	Polución	스모그
+污泥攻击	污泥攻擊	ヘドロこうげき	Sludge	Détritus	Schlammbad	Fango	Residuos	오물공격
+骨棒	骨棒	ホネこんぼう	Bone Club	Massd'Os	Knochenkeule	Ossoclava	Hueso Palo	뼈다귀치기
+大字爆炎	大字爆炎	だいもんじ	Fire Blast	Déflagration	Feuersturm	Fuocobomba	Llamarada	불대문자
+攀瀑	攀瀑	たきのぼり	Waterfall	Cascade	Kaskade	Cascata	Cascada	폭포오르기
+贝壳夹击	貝殼夾擊	からではさむ	Clamp	Claquoir	Schnapper	Tenaglia	Tenaza	껍질끼우기
+高速星星	高速星星	スピードスター	Swift	Météores	Sternschauer	Comete	Rapidez	스피드스타
+火箭头锤	火箭頭錘	ロケットずつき	Skull Bash	Coud'Krâne	Schädelwumme	Capocciata	Cabezazo	로케트박치기
+尖刺加农炮	尖刺加農炮	とげキャノン	Spike Cannon	Picanon	Dornkanone	Sparalance	Clavo Cañón	가시대포
+缠绕	纏繞	からみつく	Constrict	Constriction	Umklammerung	Limitazione	Restricción	휘감기
+瞬间失忆	瞬間失憶	ドわすれ	Amnesia	Amnésie	Amnesie	Amnesia	Amnesia	망각술
+折弯汤匙	折彎湯匙	スプーンまげ	Kinesis	Télékinésie	Psykraft	Cinèsi	Kinético	숟가락휘기
+生蛋	生蛋	タマゴうみ	Soft-Boiled	E-Coque	Weichei	Covauova	Amortiguador	알낳기
+飞膝踢	飛膝踢	とびひざげり	High Jump Kick	Pied Voltige	Turmkick	Calcinvolo	Pat. Salto Alta	무릎차기
+大蛇瞪眼	大蛇瞪眼	へびにらみ	Glare	Regard Médusant	Giftblick	Sguardo Feroce	Deslumbrar	뱀눈초리
+食梦	食夢	ゆめくい	Dream Eater	Dévorêve	Traumfresser	Mangiasogni	Come Sueños	꿈먹기
+毒瓦斯	毒瓦斯	どくガス	Poison Gas	Gaz Toxik	Giftwolke	Velenogas	Gas Venenoso	독가스
+投球	投球	たまなげ	Barrage	Pilonnage	Stakkato	Attacco Pioggia	Presa	구슬던지기
+吸血	吸血	きゅうけつ	Leech Life	Vampirisme	Blutsauger	Sanguisuga	Chupavidas	흡혈
+恶魔之吻	惡魔之吻	あくまのキッス	Lovely Kiss	Grobisou	Todeskuss	Demonbacio	Beso Amoroso	악마의키스
+神鸟猛击	神鳥猛擊	ゴッドバード	Sky Attack	Piqué	Himmelsfeger	Aeroattacco	Ataque Aéreo	불새
+变身	變身	へんしん	Transform	Morphing	Wandler	Trasformazione	Transformación	변신
+泡沫	泡沫	あわ	Bubble	Écume	Blubber	Bolla	Burbuja	거품
+迷昏拳	迷昏拳	ピヨピヨパンチ	Dizzy Punch	Uppercut	Irrschlag	Stordipugno	Puño Mareo	잼잼펀치
+蘑菇孢子	蘑菇孢子	キノコのほうし	Spore	Spore	Pilzspore	Spora	Espora	버섯포자
+闪光	閃光	フラッシュ	Flash	Flash	Blitz	Flash	Destello	플래시
+精神波	精神波	サイコウェーブ	Psywave	Vague Psy	Psywelle	Psiconda	Psicoonda	사이코웨이브
+跃起	躍起	はねる	Splash	Trempette	Platscher	Splash	Salpicadura	튀어오르기
+溶化	溶化	とける	Acid Armor	Acidarmure	Säurepanzer	Scudo Acido	Armadura Ácida	녹기
+蟹钳锤	蟹鉗錘	クラブハンマー	Crabhammer	Pince-Masse	Krabbhammer	Martellata	Martillazo	찝게햄머
+大爆炸	大爆炸	だいばくはつ	Explosion	Explosion	Explosion	Esplosione	Explosión	대폭발
+乱抓	亂抓	みだれひっかき	Fury Swipes	Combo-Griffe	Kratzfurie	Sfuriate	Golpes Furia	마구할퀴기
+骨头回力镖	骨頭回力鏢	ホネブーメラン	Bonemerang	Osmerang	Knochmerang	Ossomerang	Huesomerang	뼈다귀부메랑
+睡觉	睡覺	ねむる	Rest	Repos	Erholung	Riposo	Descanso	잠자기
+岩崩	岩崩	いわなだれ	Rock Slide	Éboulement	Steinhagel	Frana	Avalancha	스톤샤워
+必杀门牙	必殺門牙	ひっさつまえば	Hyper Fang	Croc de Mort	Hyperzahn	Iperzanna	Hipercolmillo	필살앞니
+棱角化	稜角化	かくばる	Sharpen	Affûtage	Schärfer	Affilatore	Afilar	각지기
+纹理	紋理	テクスチャー	Conversion	Conversion	Umwandlung	Conversione	Conversión	텍스처
+三重攻击	三重攻擊	トライアタック	Tri Attack	Triplattaque	Triplette	Tripletta	Triataque	트라이어택
+愤怒门牙	憤怒門牙	いかりのまえば	Super Fang	Croc Fatal	Superzahn	Superzanna	Superdiente	분노의앞니
+劈开	劈開	きりさく	Slash	Tranche	Schlitzer	Lacerazione	Cuchillada	베어가르기
+替身	替身	みがわり	Substitute	Clonage	Delegator	Sostituto	Sustituto	대타출동
+挣扎	掙扎	わるあがき	Struggle	Lutte	Verzweifler	Scontro	Forcejeo	발버둥
+写生	寫生	スケッチ	Sketch	Gribouille	Nachahmer	Schizzo	Esquema	스케치
+三连踢	三連踢	トリプルキック	Triple Kick	Triple Pied	Dreifachkick	Triplocalcio	Triple Patada	트리플킥
+小偷	小偷	どろぼう	Thief	Larcin	Raub	Furto	Ladrón	도둑질
+蛛网	蛛網	クモのす	Spider Web	Toile	Spinnennetz	Ragnatela	Telaraña	거미집
+心之眼	心之眼	こころのめ	Mind Reader	Lire-Esprit	Willensleser	Leggimente	Telépata	마음의눈
+恶梦	惡夢	あくむ	Nightmare	Cauchemar	Nachtmahr	Incubo	Pesadilla	악몽
+火焰轮	火焰輪	かえんぐるま	Flame Wheel	Roue de Feu	Flammenrad	Ruotafuoco	Rueda Fuego	화염자동차
+打鼾	打鼾	いびき	Snore	Ronflement	Schnarcher	Russare	Ronquido	코골기
+诅咒	詛咒	のろい	Curse	Malédiction	Fluch	Maledizione	Maldición	저주
+抓狂	抓狂	じたばた	Flail	Fléau	Dreschflegel	Flagello	Azote	바둥바둥
+纹理2	紋理2	テクスチャー2	Conversion 2	Conversion 2	Umwandlung2	Conversione2	Conversión2	텍스처2
+气旋攻击	氣旋攻擊	エアロブラスト	Aeroblast	Aéroblast	Luftstoß	Aerocolpo	Aerochorro	에어로블라스트
+棉孢子	棉孢子	わたほうし	Cotton Spore	Spore Coton	Baumwollsaat	Cottonspora	Esporagodón	목화포자
+起死回生	起死回生	きしかいせい	Reversal	Contre	Gegenschlag	Contropiede	Inversión	기사회생
+怨恨	怨恨	うらみ	Spite	Dépit	Groll	Dispetto	Rencor	원한
+细雪	細雪	こなゆき	Powder Snow	Poudreuse	Pulverschnee	Polneve	Nieve Polvo	눈싸라기
+守住	守住	まもる	Protect	Abri	Schutzschild	Protezione	Protección	방어
+音速拳	音速拳	マッハパンチ	Mach Punch	Mach Punch	Tempohieb	Pugnorapido	Ultrapuño	마하펀치
+鬼面	鬼面	こわいかお	Scary Face	Grimace	Grimasse	Visotruce	Cara Susto	겁나는얼굴
+出奇一击	出奇一擊	だましうち	Feint Attack	Feinte	Finte	Finta	Finta	속여때리기
+天使之吻	天使之吻	てんしのキッス	Sweet Kiss	Doux Baiser	Bitterkuss	Dolcebacio	Beso Dulce	천사의키스
+腹鼓	腹鼓	はらだいこ	Belly Drum	Cognobidon	Bauchtrommel	Panciamburo	Tambor	배북
+污泥炸弹	污泥炸彈	ヘドロばくだん	Sludge Bomb	Bomb-Beurk	Matschbombe	Fangobomba	Bomba Lodo	오물폭탄
+掷泥	擲泥	どろかけ	Mud-Slap	Coud'Boue	Lehmschelle	Fangosberla	Bofetón Lodo	진흙뿌리기
+章鱼桶炮	章魚桶炮	オクタンほう	Octazooka	Octazooka	Octazooka	Octazooka	Pulpocañón	대포무노포
+撒菱	撒菱	まきびし	Spikes	Picots	Stachler	Punte	Púas	압정뿌리기
+电磁炮	電磁炮	でんじほう	Zap Cannon	Élecanon	Blitzkanone	Falcecannone	Electrocañón	전자포
+识破	識破	みやぶる	Foresight	Clairvoyance	Gesichte	Preveggenza	Profecía	꿰뚫어보기
+同命	同命	みちづれ	Destiny Bond	Prélèvem. Destin	Abgangsbund	Destinobbligato	Mismo Destino	길동무
+灭亡之歌	滅亡之歌	ほろびのうた	Perish Song	Requiem	Abgesang	Ultimocanto	Canto Mortal	멸망의노래
+冰冻之风	冰凍之風	こごえるかぜ	Icy Wind	Vent Glace	Eissturm	Ventogelato	Viento Hielo	얼다바람
+看穿	看穿	みきり	Detect	Détection	Scanner	Individua	Detección	판별
+骨棒乱打	骨棒亂打	ボーンラッシュ	Bone Rush	Charge-Os	Knochenhatz	Ossoraffica	Ataque Óseo	본러쉬
+锁定	鎖定	ロックオン	Lock-On	Verrouillage	Zielschuss	Localizza	Fijar Blanco	록온
+逆鳞	逆鱗	げきりん	Outrage	Colère	Wutanfall	Oltraggio	Enfado	역린
+沙暴	沙暴	すなあらし	Sandstorm	Tempête de Sable	Sandsturm	Terrempesta	Tormenta Arena	모래바람
+终极吸取	終極吸取	ギガドレイン	Giga Drain	Giga-Sangsue	Gigasauger	Gigassorbimento	Gigadrenado	기가드레인
+挺住	挺住	こらえる	Endure	Ténacité	Ausdauer	Resistenza	Aguante	버티기
+撒娇	撒嬌	あまえる	Charm	Charme	Charme	Fascino	Encanto	애교부리기
+滚动	滾動	ころがる	Rollout	Roulade	Walzer	Rotolamento	Desenrollar	구르기
+点到为止	點到為止	みねうち	False Swipe	Faux-Chage	Trugschlag	Falsofinale	Falsotortazo	칼등치기
+虚张声势	虛張聲勢	いばる	Swagger	Vantardise	Angeberei	Bullo	Contoneo	뽐내기
+喝牛奶	喝牛奶	ミルクのみ	Milk Drink	Lait à Boire	Milchgetränk	Buonlatte	Batido	우유마시기
+电光	電光	スパーク	Spark	Étincelle	Funkensprung	Scintilla	Chispa	스파크
+连斩	連斬	れんぞくぎり	Fury Cutter	Taillade	Zornklinge	Tagliofuria	Corte Furia	연속자르기
+钢翼	鋼翼	はがねのつばさ	Steel Wing	Aile d'Acier	Stahlflügel	Alacciaio	Ala de Acero	강철날개
+黑色目光	黑色目光	くろいまなざし	Mean Look	Regard Noir	Horrorblick	Malosguardo	Mal de Ojo	검은눈빛
+迷人	迷人	メロメロ	Attract	Attraction	Anziehung	Attrazione	Atracción	헤롱헤롱
+梦话	夢話	ねごと	Sleep Talk	Blabla Dodo	Schlafrede	Sonnolalia	Sonámbulo	잠꼬대
+治愈铃声	治癒鈴聲	いやしのすず	Heal Bell	Glas de Soin	Vitalglocke	Rintoccasana	Campana Cura	치료방울
+报恩	報恩	おんがえし	Return	Retour	Rückkehr	Ritorno	Retribución	은혜갚기
+礼物	禮物	プレゼント	Present	Cadeau	Geschenk	Regalino	Presente	프레젠트
+迁怒	遷怒	やつあたり	Frustration	Frustration	Frustration	Frustrazione	Frustración	화풀이
+神秘守护	神秘守護	しんぴのまもり	Safeguard	Rune Protect	Bodyguard	Salvaguardia	Velo Sagrado	신비의부적
+分担痛楚	分擔痛楚	いたみわけ	Pain Split	Balance	Leidteiler	Malcomune	Divide Dolor	아픔나누기
+神圣之火	神聖之火	せいなるほのお	Sacred Fire	Feu Sacré	Läuterfeuer	Magifuoco	Fuego Sagrado	성스러운불꽃
+震级	震級	マグニチュード	Magnitude	Ampleur	Intensität	Magnitudo	Magnitud	매그니튜드
+爆裂拳	爆裂拳	ばくれつパンチ	Dynamic Punch	Dynamopoing	Wuchtschlag	Dinamipugno	Puño Dinámico	폭발펀치
+超级角击	超級角擊	メガホーン	Megahorn	Mégacorne	Vielender	Megacorno	Megacuerno	메가폰
+龙息	龍息	りゅうのいぶき	Dragon Breath	Dracosouffle	Feuerodem	Dragospiro	Dragoaliento	용의숨결
+接棒	接棒	バトンタッチ	Baton Pass	Relais	Stafette	Staffetta	Relevo	바톤터치
+再来一次	再來一次	アンコール	Encore	Encore	Zugabe	Ripeti	Otra Vez	앵콜
+追打	追打	おいうち	Pursuit	Poursuite	Verfolgung	Inseguimento	Persecución	따라가때리기
+高速旋转	高速旋轉	こうそくスピン	Rapid Spin	Tour Rapide	Turbodreher	Rapigiro	Giro Rápido	고속스핀
+甜甜香气	甜甜香氣	あまいかおり	Sweet Scent	Doux Parfum	Lockduft	Profumino	Dulce Aroma	달콤한향기
+铁尾	鐵尾	アイアンテール	Iron Tail	Queue de Fer	Eisenschweif	Codacciaio	Cola Férrea	아이언테일
+金属爪	金屬爪	メタルクロー	Metal Claw	Griffe Acier	Metallklaue	Ferrartigli	Garra Metal	메탈크로우
+借力摔	借力摔	あてみなげ	Vital Throw	Corps Perdu	Überwurf	Vitaltiro	Tiro Vital	받아던지기
+晨光	晨光	あさのひざし	Morning Sun	Aurore	Morgengrauen	Mattindoro	Sol Matinal	아침햇살
+光合作用	光合作用	こうごうせい	Synthesis	Synthèse	Synthese	Sintesi	Síntesis	광합성
+月光	月光	つきのひかり	Moonlight	Rayon Lune	Mondschein	Lucelunare	Luz Lunar	달의불빛
+觉醒力量	覺醒力量	めざめるパワー	Hidden Power	Puissance Cachée	Kraftreserve	Introforza	Poder Oculto	잠재파워
+十字劈	十字劈	クロスチョップ	Cross Chop	Coup-Croix	Kreuzhieb	Incrocolpo	Tajo Cruzado	크로스촙
+龙卷风	龍捲風	たつまき	Twister	Ouragan	Windhose	Tornado	Ciclón	회오리
+求雨	求雨	あまごい	Rain Dance	Danse Pluie	Regentanz	Pioggiadanza	Danza Lluvia	비바라기
+大晴天	大晴天	にほんばれ	Sunny Day	Zénith	Sonnentag	Giornodisole	Día Soleado	쾌청
+咬碎	咬碎	かみくだく	Crunch	Mâchouille	Knirscher	Sgranocchio	Triturar	깨물어부수기
+镜面反射	鏡面反射	ミラーコート	Mirror Coat	Voile Miroir	Spiegelcape	Specchiovelo	Manto Espejo	미러코트
+自我暗示	自我暗示	じこあんじ	Psych Up	Boost	Psycho-Plus	Psicamisù	Más Psique	자기암시
+神速	神速	しんそく	Extreme Speed	Vitesse Extrême	Turbotempo	Extrarapido	Veloc. Extrema	신속
+原始之力	原始之力	げんしのちから	Ancient Power	Pouvoir Antique	Antik-Kraft	Forzantica	Poder Pasado	원시의힘
+暗影球	暗影球	シャドーボール	Shadow Ball	Ball'Ombre	Spukball	Palla Ombra	Bola Sombra	섀도볼
+预知未来	預知未來	みらいよち	Future Sight	Prescience	Seher	Divinazione	Premonición	미래예지
+碎岩	碎岩	いわくだき	Rock Smash	Éclate-Roc	Zertrümmerer	Spaccaroccia	Golpe Roca	바위깨기
+潮旋	潮旋	うずしお	Whirlpool	Siphon	Whirlpool	Mulinello	Torbellino	바다회오리
+围攻	圍攻	ふくろだたき	Beat Up	Baston	Prügler	Picchiaduro	Paliza	집단구타
+击掌奇袭	擊掌奇襲	ねこだまし	Fake Out	Bluff	Mogelhieb	Bruciapelo	Sorpresa	속이다
+吵闹	吵鬧	さわぐ	Uproar	Brouhaha	Aufruhr	Baraonda	Alboroto	소란피기
+蓄力	蓄力	たくわえる	Stockpile	Stockage	Horter	Accumulo	Reserva	비축하기
+喷出	噴出	はきだす	Spit Up	Relâche	Entfessler	Sfoghenergia	Escupir	토해내기
+吞下	吞下	のみこむ	Swallow	Avale	Verzehrer	Introenergia	Tragar	꿀꺽
+热风	熱風	ねっぷう	Heat Wave	Canicule	Hitzewelle	Ondacalda	Onda Ígnea	열풍
+冰雹	冰雹	あられ	Hail	Grêle	Hagelsturm	Grandine	Granizo	싸라기눈
+无理取闹	無理取鬧	いちゃもん	Torment	Tourmente	Folterknecht	Attaccalite	Tormento	트집
+吹捧	吹捧	おだてる	Flatter	Flatterie	Schmeichler	Adulazione	Camelo	부추기기
+鬼火	鬼火	おにび	Will-O-Wisp	Feu Follet	Irrlicht	Fuocofatuo	Fuego Fatuo	도깨비불
+临别礼物	臨別禮物	おきみやげ	Memento	Souvenir	Memento-Mori	Memento	Legado	추억의선물
+硬撑	硬撐	からげんき	Facade	Façade	Fassade	Facciata	Imagen	객기
+真气拳	真氣拳	きあいパンチ	Focus Punch	Mitra-Poing	Power-Punch	Centripugno	Puño Certero	힘껏펀치
+清醒	清醒	きつけ	Smelling Salts	Stimulant	Riechsalz	Maniereforti	Estímulo	정신차리기
+看我嘛	看我嘛	このゆびとまれ	Follow Me	Par Ici	Spotlight	Sonoqui	Señuelo	날따름
+自然之力	自然之力	しぜんのちから	Nature Power	Force-Nature	Natur-Kraft	Naturforza	Adaptación	자연의힘
+充电	充電	じゅうでん	Charge	Chargeur	Ladevorgang	Sottocarica	Carga	충전
+挑衅	挑釁	ちょうはつ	Taunt	Provoc	Verhöhner	Provocazione	Mofa	도발
+帮助	幫助	てだすけ	Helping Hand	Coup d'Main	Rechte Hand	Altruismo	Refuerzo	도우미
+戏法	戲法	トリック	Trick	Tourmagik	Trickbetrug	Raggiro	Truco	트릭
+扮演	扮演	なりきり	Role Play	Imitation	Rollentausch	Giocodiruolo	Imitación	역할
+祈愿	祈願	ねがいごと	Wish	Vœu	Wunschtraum	Desiderio	Deseo	희망사항
+借助	借助	ねこのて	Assist	Assistance	Zuschuss	Assistente	Ayuda	조수
+扎根	扎根	ねをはる	Ingrain	Racines	Verwurzler	Radicamento	Arraigo	뿌리박기
+蛮力	蠻力	ばかぢから	Superpower	Surpuissance	Kraftkoloss	Troppoforte	Fuerza Bruta	엄청난힘
+魔法反射	魔法反射	マジックコート	Magic Coat	Reflet Magik	Magiemantel	Magivelo	Capa Mágica	매직코트
+回收利用	回收利用	リサイクル	Recycle	Recyclage	Aufbereitung	Riciclo	Reciclaje	리사이클
+报复	報復	リベンジ	Revenge	Vendetta	Vergeltung	Vendetta	Desquite	리벤지
+劈瓦	劈瓦	かわらわり	Brick Break	Casse-Brique	Durchbruch	Breccia	Demolición	깨트리다
+哈欠	哈欠	あくび	Yawn	Bâillement	Gähner	Sbadiglio	Bostezo	하품
+拍落	拍落	はたきおとす	Knock Off	Sabotage	Abschlag	Privazione	Desarme	탁쳐서떨구기
+蛮干	蠻幹	がむしゃら	Endeavor	Effort	Notsituation	Rimonta	Esfuerzo	죽기살기
+喷火	噴火	ふんか	Eruption	Éruption	Eruption	Eruzione	Estallido	분화
+特性互换	特性互換	スキルスワップ	Skill Swap	Échange	Wertewechsel	Baratto	Intercambio	스킬스웹
+封印	封印	ふういん	Imprison	Possessif	Begrenzer	Esclusiva	Cerca	봉인
+焕然一新	煥然一新	リフレッシュ	Refresh	Régénération	Heilung	Rinfrescata	Alivio	리프레쉬
+怨念	怨念	おんねん	Grudge	Rancune	Nachspiel	Rancore	Rabia	원념
+抢夺	搶奪	よこどり	Snatch	Saisie	Übernahme	Scippo	Robo	가로챔
+秘密之力	秘密之力	ひみつのちから	Secret Power	Force Cachée	Geheimpower	Forzasegreta	Daño Secreto	비밀의힘
+潜水	潛水	ダイビング	Dive	Plongée	Taucher	Sub	Buceo	다이빙
+猛推	猛推	つっぱり	Arm Thrust	Cogne	Armstoß	Sberletese	Empujón	손바닥치기
+保护色	保護色	ほごしょく	Camouflage	Camouflage	Tarnung	Camuffamento	Camuflaje	보호색
+萤火	螢火	ほたるび	Tail Glow	Lumiqueue	Schweifglanz	Codadiluce	Ráfaga	반딧불
+洁净光芒	潔淨光芒	ラスターパージ	Luster Purge	Lumi-Éclat	Scheinwerfer	Abbagliante	Resplandor	라스트버지
+薄雾球	薄霧球	ミストボール	Mist Ball	Ball'Brume	Nebelball	Foschisfera	Bola Neblina	미스트볼
+羽毛舞	羽毛舞	フェザーダンス	Feather Dance	Danse-Plume	Daunenreigen	Danzadipiume	Danza Pluma	깃털댄스
+摇晃舞	搖晃舞	フラフラダンス	Teeter Dance	Danse-Folle	Taumeltanz	Strampadanza	Danza Caos	흔들흔들댄스
+火焰踢	火焰踢	ブレイズキック	Blaze Kick	Pied Brûleur	Feuerfeger	Calciardente	Patada Ígnea	브레이즈킥
+玩泥巴	玩泥巴	どろあそび	Mud Sport	Lance-Boue	Lehmsuhler	Fangata	Chapoteo Lodo	흙놀이
+冰球	冰球	アイスボール	Ice Ball	Ball'Glace	Frostbeule	Palla Gelo	Bola Hielo	아이스볼
+尖刺臂	尖刺臂	ニードルアーム	Needle Arm	Poing Dard	Nietenranke	Pugnospine	Brazo Pincho	바늘팔
+偷懒	偷懶	なまける	Slack Off	Paresse	Tagedieb	Pigro	Relajo	태만함
+巨声	巨聲	ハイパーボイス	Hyper Voice	Mégaphone	Schallwelle	Granvoce	Vozarrón	하이퍼보이스
+剧毒牙	劇毒牙	どくどくのキバ	Poison Fang	Crochet Venin	Giftzahn	Velenodenti	Colmillo Ven	독엄니
+撕裂爪	撕裂爪	ブレイククロー	Crush Claw	Éclate Griffe	Zermalmklaue	Tritartigli	Garra Brutal	브레이크크루
+爆炸烈焰	爆炸烈焰	ブラストバーン	Blast Burn	Rafale Feu	Lohekanonade	Incendio	Anillo Ígneo	블러스트번
+加农水炮	加農水炮	ハイドロカノン	Hydro Cannon	Hydroblast	Aquahaubitze	Idrocannone	Hidrocañón	하이드로캐논
+彗星拳	彗星拳	コメットパンチ	Meteor Mash	Poing Météore	Sternenhieb	Meteorpugno	Puño Meteoro	코멧펀치
+惊吓	驚嚇	おどろかす	Astonish	Étonnement	Erstauner	Sgomento	Impresionar	놀래키기
+气象球	氣象球	ウェザーボール	Weather Ball	Ball'Météo	Meteorologe	Palla Clima	Meteorobola	웨더볼
+芳香治疗	芳香治療	アロマセラピー	Aromatherapy	Aromathérapie	Aromakur	Aromaterapia	Aromaterapia	아로마테라피
+假哭	假哭	うそなき	Fake Tears	Croco Larme	Trugträne	Falselacrime	Llanto Falso	거짓울음
+空气利刃	空氣利刃	エアカッター	Air Cutter	Tranch'Air	Windschnitt	Aerasoio	Aire Afilado	에어컷터
+过热	過熱	オーバーヒート	Overheat	Surchauffe	Hitzekoller	Vampata	Sofoco	오버히트
+气味侦测	氣味偵測	かぎわける	Odor Sleuth	Flair	Schnüffler	Segugio	Rastreo	냄새구별
+岩石封锁	岩石封鎖	がんせきふうじ	Rock Tomb	Tomberoche	Felsgrab	Rocciotomba	Tumba Rocas	암석봉인
+银色旋风	銀色旋風	ぎんいろのかぜ	Silver Wind	Vent Argenté	Silberhauch	Ventargenteo	Viento Plata	은빛바람
+金属音	金屬音	きんぞくおん	Metal Sound	Strido-Son	Metallsound	Ferrostrido	Eco Metálico	금속음
+草笛	草笛	くさぶえ	Grass Whistle	Siffl'Herbe	Grasflöte	Meloderba	Silbato	풀피리
+挠痒	搔癢	くすぐる	Tickle	Chatouille	Spaßkanone	Solletico	Cosquillas	간지르기
+宇宙力量	宇宙力量	コスモパワー	Cosmic Power	Force Cosmik	Kosmik-Kraft	Cosmoforza	Masa Cósmica	코스믹파워
+喷水	噴水	しおふき	Water Spout	Giclédo	Fontränen	Zampillo	Salpicar	해수스파우팅
+信号光束	信號光束	シグナルビーム	Signal Beam	Rayon Signal	Ampelleuchte	Segnoraggio	Doble Rayo	시그널빔
+暗影拳	暗影拳	シャドーパンチ	Shadow Punch	Poing Ombre	Finsterfaust	Pugnodombra	Puño Sombra	섀도펀치
+神通力	神通力	じんつうりき	Extrasensory	Extrasenseur	Sondersensor	Extrasenso	Paranormal	신통력
+冲天拳	衝天拳	スカイアッパー	Sky Uppercut	Stratopercut	Himmelhieb	Stramontante	Gancho Alto	스카이업퍼
+流沙地狱	流沙地獄	すなじごく	Sand Tomb	Tourbi-Sable	Sandgrab	Sabbiotomba	Bucle Arena	모래지옥
+绝对零度	絕對零度	ぜったいれいど	Sheer Cold	Glaciation	Eiseskälte	Purogelo	Frío Polar	절대영도
+浊流	濁流	だくりゅう	Muddy Water	Ocroupi	Lehmbrühe	Fanghiglia	Agua Lodosa	탁류
+种子机关枪	種子機關槍	タネマシンガン	Bullet Seed	Balle Graine	Kugelsaat	Semitraglia	Recurrente	기관총
+燕返	燕返	つばめがえし	Aerial Ace	Aéropique	Aero-Ass	Aeroassalto	Golpe Aéreo	제비반환
+冰锥	冰錐	つららばり	Icicle Spear	Stalagtite	Eisspeer	Gelolancia	Carámbano	고드름침
+铁壁	鐵壁	てっぺき	Iron Defense	Mur de Fer	Eisenabwehr	Ferroscudo	Defensa Férrea	철벽
+挡路	擋路	とおせんぼう	Block	Barrage	Rückentzug	Blocco	Bloqueo	블록
+长嚎	長嚎	とおぼえ	Howl	Grondement	Jauler	Gridodilotta	Aullido	멀리짖음
+龙爪	龍爪	ドラゴンクロー	Dragon Claw	Dracogriffe	Drachenklaue	Dragartigli	Garra Dragón	드래곤크루
+疯狂植物	瘋狂植物	ハードプラント	Frenzy Plant	Végé-Attak	Flora-Statue	Radicalbero	Planta Feroz	하드플랜트
+健美	健美	ビルドアップ	Bulk Up	Gonflette	Protzer	Granfisico	Corpulencia	벌크업
+弹跳	彈跳	とびはねる	Bounce	Rebond	Sprungfeder	Rimbalzo	Bote	뛰어오르다
+泥巴射击	泥巴射擊	マッドショット	Mud Shot	Tir de Boue	Lehmschuss	Colpodifango	Disparo Lodo	머드숏
+毒尾	毒尾	ポイズンテール	Poison Tail	Queue-Poison	Giftschweif	Velenocoda	Cola Veneno	포이즌테일
+渴望	渴望	ほしがる	Covet	Implore	Bezirzer	Supplica	Antojo	탐내다
+伏特攻击	伏特攻擊	ボルテッカー	Volt Tackle	Électacle	Volttackle	Locomovolt	Placaje Eléc	볼트태클
+魔法叶	魔法葉	マジカルリーフ	Magical Leaf	Feuille Magik	Zauberblatt	Fogliamagica	Hoja Mágica	메지컬리프
+玩水	玩水	みずあそび	Water Sport	Tourniquet	Nassmacher	Docciascudo	Hidrochorro	물놀이
+冥想	冥想	めいそう	Calm Mind	Plénitude	Gedankengut	Calmamente	Paz Mental	명상
+叶刃	葉刃	リーフブレード	Leaf Blade	Lame-Feuille	Laubklinge	Fendifoglia	Hoja Aguda	리프블레이드
+龙之舞	龍之舞	りゅうのまい	Dragon Dance	Danse Draco	Drachentanz	Dragodanza	Danza Dragón	용의춤
+岩石爆击	岩石爆擊	ロックブラスト	Rock Blast	Boule Roc	Felswurf	Cadutamassi	Pedrada	락블레스트
+电击波	電擊波	でんげきは	Shock Wave	Onde de Choc	Schockwelle	Ondashock	Onda Voltio	전격파
+水之波动	水之波動	みずのはどう	Water Pulse	Vibraqua	Aquawelle	Idropulsar	Hidropulso	물의파동
+破灭之愿	破滅之願	はめつのねがい	Doom Desire	Carnareket	Kismetwunsch	Obbliderio	Deseo Oculto	파멸의소원
+精神突进	精神突進	サイコブースト	Psycho Boost	Psycho Boost	Psyschub	Psicoslancio	Psicoataque	사이코부스트
+羽栖	羽棲	はねやすめ	Roost	Atterrissage	Ruheort	Trespolo	Respiro	날개쉬기
+重力	重力	じゅうりょく	Gravity	Gravité	Erdanziehung	Gravità	Gravedad	중력
+奇迹之眼	奇跡之眼	ミラクルアイ	Miracle Eye	Œil Miracle	Wunderauge	Miracolvista	Gran Ojo	미라클아이
+唤醒巴掌	喚醒巴掌	めざましビンタ	Wake-Up Slap	Réveil Forcé	Weckruf	Svegliopacca	Espabila	잠깨움뺨치기
+臂锤	臂錘	アームハンマー	Hammer Arm	Marto-Poing	Hammerarm	Martelpugno	Machada	암해머
+陀螺球	陀螺球	ジャイロボール	Gyro Ball	Gyroballe	Gyroball	Vortexpalla	Giro Bola	자이로볼
+治愈之愿	治癒之願	いやしのねがい	Healing Wish	Vœu Soin	Heilopfer	Curardore	Deseo Cura	치유소원
+盐水	鹽水	しおみず	Brine	Saumure	Lake	Acquadisale	Salmuera	소금물
+自然之恩	自然之恩	しぜんのめぐみ	Natural Gift	Don Naturel	Beerenkräfte	Dononaturale	Don Natural	자연의은혜
+佯攻	佯攻	フェイント	Feint	Ruse	Offenlegung	Fintoattacco	Amago	페인트
+啄食	啄食	ついばむ	Pluck	Picore	Pflücker	Spennata	Picoteo	쪼아대기
+顺风	順風	おいかぜ	Tailwind	Vent Arrière	Rückenwind	Ventoincoda	Viento Afín	순풍
+点穴	點穴	つぼをつく	Acupressure	Acupression	Akupressur	Acupressione	Acupresión	경혈찌르기
+金属爆炸	金屬爆炸	メタルバースト	Metal Burst	Fulmifer	Metallstoß	Metalscoppio	Represión Metal	메탈버스트
+急速折返	急速折返	とんぼがえり	U-turn	Demi-Tour	Kehrtwende	Retromarcia	Ida y Vuelta	유턴
+近身战	近身戰	インファイト	Close Combat	Close Combat	Nahkampf	Zuffa	A Bocajarro	인파이트
+以牙还牙	以牙還牙	しっぺがえし	Payback	Représailles	Gegenstoß	Rivincita	Vendetta	보복
+恶意追击	惡意追擊	ダメおし	Assurance	Assurance	Gewissheit	Garanzia	Buena Baza	승부굳히기
+查封	查封	さしおさえ	Embargo	Embargo	Itemsperre	Divieto	Embargo	금제
+投掷	投擲	なげつける	Fling	Dégommage	Schleuder	Lancio	Lanzamiento	내던지기
+精神转移	精神轉移	サイコシフト	Psycho Shift	Échange Psy	Psybann	Psicotrasfer	Psicocambio	사이코시프트
+王牌	王牌	きりふだ	Trump Card	Atout	Trumpfkarte	Asso	As Oculto	마지막수단
+回复封锁	回復封鎖	かいふくふうじ	Heal Block	Anti-Soin	Heilblockade	Anticura	Anticura	회복봉인
+绞紧	絞緊	しぼりとる	Wring Out	Essorage	Auswringen	Strizzata	Estrujón	쥐어짜기
+力量戏法	力量戲法	パワートリック	Power Trick	Astuce Force	Krafttrick	Ingannoforza	Truco Fuerza	파워트릭
+胃液	胃液	いえき	Gastro Acid	Suc Digestif	Magensäfte	Gastroacido	Bilis	위액
+幸运咒语	幸運咒語	おまじない	Lucky Chant	Air Veinard	Beschwörung	Fortuncanto	Conjuro	주술
+抢先一步	搶先一步	さきどり	Me First	Moi d'Abord	Egotrip	Precedenza	Yo Primero	선취
+仿效	仿效	まねっこ	Copycat	Photocopie	Imitator	Copione	Copión	흉내쟁이
+力量互换	力量互換	パワースワップ	Power Swap	Permuforce	Krafttausch	Barattoforza	Cambia Fuerza	파워스웹
+防守互换	防守互換	ガードスワップ	Guard Swap	Permugarde	Schutztausch	Barattoscudo	Cambia Defensa	가드스웹
+惩罚	懲罰	おしおき	Punishment	Punition	Strafattacke	Punizione	Castigo	혼내기
+珍藏	珍藏	とっておき	Last Resort	Dernier Recours	Zuflucht	Ultimascelta	Última Baza	뒀다쓰기
+烦恼种子	煩惱種子	なやみのタネ	Worry Seed	Soucigraine	Sorgensamen	Affannoseme	Abatidoras	고민씨
+突袭	突襲	ふいうち	Sucker Punch	Coup Bas	Tiefschlag	Sbigoattacco	Golpe Bajo	기습
+毒菱	毒菱	どくびし	Toxic Spikes	Pics Toxik	Giftspitzen	Fielepunte	Púas Tóxicas	독압정
+心灵互换	心靈互換	ハートスワップ	Heart Swap	Permucœur	Statustausch	Cuorbaratto	Cambia Almas	하트스웹
+水流环	水流環	アクアリング	Aqua Ring	Anneau Hydro	Wasserring	Acquanello	Acua Aro	아쿠아링
+电磁飘浮	電磁飄浮	でんじふゆう	Magnet Rise	Vol Magnétik	Magnetflug	Magnetascesa	Levitón	전자부유
+闪焰冲锋	閃焰衝鋒	フレアドライブ	Flare Blitz	Boutefeu	Flammenblitz	Fuococarica	Envite Ígneo	플레어드라이브
+发劲	發勁	はっけい	Force Palm	Forte-Paume	Kraftwelle	Palmoforza	Palmeo	발경
+波导弹	波導彈	はどうだん	Aura Sphere	Aurasphère	Aurasphäre	Forzasfera	Esfera Aural	파동탄
+岩石打磨	岩石打磨	ロックカット	Rock Polish	Poliroche	Steinpolitur	Lucidatura	Pulimento	록커트
+毒击	毒擊	どくづき	Poison Jab	Direct Toxik	Gifthieb	Velenpuntura	Puya Nociva	독찌르기
+恶之波动	惡之波動	あくのはどう	Dark Pulse	Vibrobscur	Finsteraura	Neropulsar	Pulso Umbrío	악의파동
+暗袭要害	暗襲要害	つじぎり	Night Slash	Tranche-Nuit	Nachthieb	Nottesferza	Tajo Umbrío	깜짝베기
+水流尾	水流尾	アクアテール	Aqua Tail	Hydroqueue	Nassschweif	Idrondata	Acua Cola	아쿠아테일
+种子炸弹	種子炸彈	タネばくだん	Seed Bomb	Canon Graine	Samenbomben	Semebomba	Bomba Germen	씨폭탄
+空气斩	空氣斬	エアスラッシュ	Air Slash	Lame d'Air	Luftschnitt	Eterelama	Tajo Aéreo	에어슬래시
+十字剪	十字剪	シザークロス	X-Scissor	Plaie-Croix	Kreuzschere	Forbice X	Tijera X	시저크로스
+虫鸣	蟲鳴	むしのさざめき	Bug Buzz	Bourdon	Käfergebrumm	Ronzio	Zumbido	벌레의야단법석
+龙之波动	龍之波動	りゅうのはどう	Dragon Pulse	Dracochoc	Drachenpuls	Dragopulsar	Pulso Dragón	용의파동
+龙之俯冲	龍之俯衝	ドラゴンダイブ	Dragon Rush	Dracocharge	Drachenstoß	Dragofuria	Carga Dragón	드래곤다이브
+力量宝石	力量寶石	パワージェム	Power Gem	Rayon Gemme	Juwelenkraft	Gemmoforza	Joya de Luz	파워젬
+吸取拳	吸取拳	ドレインパンチ	Drain Punch	Vampipoing	Ableithieb	Assorbipugno	Puño Drenaje	드레인펀치
+真空波	真空波	しんくうは	Vacuum Wave	Onde Vide	Vakuumwelle	Vuotonda	Onda Vacío	진공파
+真气弹	真氣彈	きあいだま	Focus Blast	Exploforce	Fokusstoß	Focalcolpo	Onda Certera	기합구슬
+能量球	能量球	エナジーボール	Energy Ball	Éco-Sphère	Energieball	Energipalla	Energibola	에너지볼
+勇鸟猛攻	勇鳥猛攻	ブレイブバード	Brave Bird	Rapace	Sturzflug	Baldeali	Pájaro Osado	브레이브버드
+大地之力	大地之力	だいちのちから	Earth Power	Telluriforce	Erdkräfte	Geoforza	Tierra Viva	대지의힘
+掉包	掉包	すりかえ	Switcheroo	Passe-Passe	Wechseldich	Rapidscambio	Trapicheo	바꿔치기
+终极冲击	終極衝擊	ギガインパクト	Giga Impact	Giga Impact	Gigastoß	Gigaimpatto	Giga Impacto	기가임팩트
+诡计	詭計	わるだくみ	Nasty Plot	Machination	Ränkeschmied	Congiura	Maquinación	나쁜음모
+子弹拳	子彈拳	バレットパンチ	Bullet Punch	Pisto-Poing	Patronenhieb	Pugnoscarica	Puño Bala	불릿펀치
+雪崩	雪崩	ゆきなだれ	Avalanche	Avalanche	Lawine	Slavina	Alud	눈사태
+冰砾	冰礫	こおりのつぶて	Ice Shard	Éclats Glace	Eissplitter	Geloscheggia	Canto Helado	얼음뭉치
+暗影爪	暗影爪	シャドークロー	Shadow Claw	Griffe Ombre	Dunkelklaue	Ombrartigli	Garra Umbría	섀도크루
+雷电牙	雷電牙	かみなりのキバ	Thunder Fang	Crocs Éclair	Donnerzahn	Fulmindenti	Colmillo Rayo	번개엄니
+冰冻牙	冰凍牙	こおりのキバ	Ice Fang	Crocs Givre	Eiszahn	Gelodenti	Colmillo Hielo	얼음엄니
+火焰牙	火焰牙	ほのおのキバ	Fire Fang	Crocs Feu	Feuerzahn	Rogodenti	Colmillo Ígneo	불꽃엄니
+影子偷袭	影子偷襲	かげうち	Shadow Sneak	Ombre Portée	Schattenstoß	Furtivombra	Sombra Vil	야습
+泥巴炸弹	泥巴炸彈	どろばくだん	Mud Bomb	Boue-Bombe	Schlammbombe	Pantanobomba	Bomba Fango	진흙폭탄
+精神利刃	精神利刃	サイコカッター	Psycho Cut	Coupe Psycho	Psychoklinge	Psicotaglio	Psicocorte	사이코커터
+意念头锤	意念頭錘	しねんのずつき	Zen Headbutt	Psykoud'Boul	Zen-Kopfstoß	Cozzata Zen	Cabezazo Zen	사념의박치기
+镜光射击	鏡光射擊	ミラーショット	Mirror Shot	Miroi-Tir	Spiegelsalve	Cristalcolpo	Disparo Espejo	미러숏
+加农光炮	加農光炮	ラスターカノン	Flash Cannon	Luminocanon	Lichtkanone	Cannonflash	Foco Resplandor	러스터캐논
+攀岩	攀岩	ロッククライム	Rock Climb	Escalade	Kraxler	Scalaroccia	Treparrocas	락클라임
+清除浓雾	清除濃霧	きりばらい	Defog	Anti-Brume	Auflockern	Scacciabruma	Despejar	안개제거
+戏法空间	戲法空間	トリックルーム	Trick Room	Distorsion	Bizarroraum	Distortozona	Espacio Raro	트릭룸
+流星群	流星群	りゅうせいぐん	Draco Meteor	Draco Météore	Draco Meteor	Dragobolide	Cometa Draco	용성군
+放电	放電	ほうでん	Discharge	Coup d'Jus	Ladungsstoß	Scarica	Chispazo	방전
+喷烟	噴煙	ふんえん	Lava Plume	Ébullilave	Flammensturm	Lavasbuffo	Humareda	분연
+飞叶风暴	飛葉風暴	リーフストーム	Leaf Storm	Tempête Verte	Blättersturm	Verdebufera	Lluevehojas	리프스톰
+强力鞭打	強力鞭打	パワーウィップ	Power Whip	Mégafouet	Blattgeißel	Vigorcolpo	Latigazo	파워휩
+岩石炮	岩石炮	がんせきほう	Rock Wrecker	Roc-Boulet	Felswerfer	Devastomasso	Romperrocas	암석포
+十字毒刃	十字毒刃	クロスポイズン	Cross Poison	Poison-Croix	Giftstreich	Velenocroce	Veneno X	크로스포이즌
+垃圾射击	垃圾射擊	ダストシュート	Gunk Shot	Détricanon	Mülltreffer	Sporcolancio	Lanza Mugre	더스트슈트
+铁头	鐵頭	アイアンヘッド	Iron Head	Tête de Fer	Eisenschädel	Metaltestata	Cabeza de Hierro	아이언헤드
+磁铁炸弹	磁鐵炸彈	マグネットボム	Magnet Bomb	Bombaimant	Magnetbombe	Bombagnete	Bomba Imán	마그넷봄
+尖石攻击	尖石攻擊	ストーンエッジ	Stone Edge	Lame de Roc	Steinkante	Pietrataglio	Roca Afilada	스톤에지
+诱惑	誘惑	ゆうわく	Captivate	Séduction	Liebreiz	Incanto	Seducción	유혹
+隐形岩	隱形岩	ステルスロック	Stealth Rock	Piège de Roc	Tarnsteine	Levitoroccia	Trampa Rocas	스텔스록
+打草结	打草結	くさむすび	Grass Knot	Nœud Herbe	Strauchler	Laccioerboso	Hierba Lazo	풀묶기
+喋喋不休	喋喋不休	おしゃべり	Chatter	Babil	Geschwätz	Schiamazzo	Cháchara	수다
+制裁光砾	制裁光礫	さばきのつぶて	Judgment	Jugement	Urteilskraft	Giudizio	Sentencia	심판의뭉치
+虫咬	蟲咬	むしくい	Bug Bite	Piqûre	Käferbiss	Coleomorso	Picadura	벌레먹음
+充电光束	充電光束	チャージビーム	Charge Beam	Rayon Chargé	Ladestrahl	Raggioscossa	Rayo Carga	차지빔
+木槌	木槌	ウッドハンマー	Wood Hammer	Martobois	Holzhammer	Mazzuolegno	Mazazo	우드해머
+水流喷射	水流噴射	アクアジェット	Aqua Jet	Aqua-Jet	Wasserdüse	Acquagetto	Acua Jet	아쿠아제트
+攻击指令	攻擊指令	こうげきしれい	Attack Order	Appel Attaque	Schlagbefehl	Comandourto	Al Ataque	공격지령
+防御指令	防禦指令	ぼうぎょしれい	Defend Order	Appel Défense	Blockbefehl	Comandoscudo	A Defender	방어지령
+回复指令	回復指令	かいふくしれい	Heal Order	Appel Soins	Heilbefehl	Comandocura	Auxilio	회복지령
+双刃头锤	雙刃頭錘	もろはのずつき	Head Smash	Fracass'Tête	Kopfstoß	Zuccata	Testarazo	양날박치기
+二连击	二連擊	ダブルアタック	Double Hit	Coup Double	Doppelschlag	Doppiosmash	Doble Golpe	더블어택
+时光咆哮	時光咆哮	ときのほうこう	Roar of Time	Hurle-Temps	Zeitenlärm	Fragortempo	Distorsión	시간의포효
+亚空裂斩	亞空裂斬	あくうせつだん	Spacial Rend	Spatio-Rift	Raumschlag	Fendispazio	Corte Vacío	공간절단
+新月舞	新月舞	みかづきのまい	Lunar Dance	Danse-Lune	Lunartanz	Lunardanza	Danza Lunar	초승달춤
+捏碎	捏碎	にぎりつぶす	Crush Grip	Presse	Quetschgriff	Sbriciolmano	Agarrón	묵사발
+熔岩风暴	熔岩風暴	マグマストーム	Magma Storm	Vortex Magma	Lavasturm	Magmaclisma	Lluvia Ígnea	마그마스톰
+暗黑洞	暗黑洞	ダークホール	Dark Void	Trou Noir	Schlummerort	Vuototetro	Brecha Negra	다크홀
+种子闪光	種子閃光	シードフレア	Seed Flare	Fulmigraine	Schocksamen	Infuriaseme	Fogonazo	시드플레어
+奇异之风	奇異之風	あやしいかぜ	Ominous Wind	Vent Mauvais	Unheilböen	Funestovento	Viento Aciago	괴상한바람
+暗影潜袭	暗影潛襲	シャドーダイブ	Shadow Force	Revenant	Schemenkraft	Oscurotuffo	Golpe Umbrío	섀도다이브
+磨爪	磨爪	つめとぎ	Hone Claws	Aiguisage	Klauenwetzer	Unghiaguzze	Afilagarras	손톱갈기
+广域防守	廣域防守	ワイドガード	Wide Guard	Garde Large	Rundumschutz	Bodyguard	Vastaguardia	와이드가드
+防守平分	防守平分	ガードシェア	Guard Split	Partage Garde	Schutzteiler	Paridifesa	Isoguardia	가드셰어
+力量平分	力量平分	パワーシェア	Power Split	Partage Force	Kraftteiler	Pariattacco	Isofuerza	파워셰어
+奇妙空间	奇妙空間	ワンダールーム	Wonder Room	Zone Étrange	Wunderraum	Mirabilzona	Zona Extraña	원더룸
+精神冲击	精神衝擊	サイコショック	Psyshock	Choc Psy	Psychoschock	Psicoshock	Psicocarga	사이코쇼크
+毒液冲击	毒液衝擊	ベノムショック	Venoshock	Choc Venin	Giftschock	Velenoshock	Carga Tóxica	베놈쇼크
+身体轻量化	身體輕量化	ボディパージ	Autotomize	Allègement	Autotomie	Sganciapesi	Aligerar	바디퍼지
+愤怒粉	憤怒粉	いかりのこな	Rage Powder	Poudre Fureur	Wutpulver	Polverabbia	Polvo Ira	분노가루
+意念移物	意念移物	テレキネシス	Telekinesis	Lévikinésie	Telekinese	Telecinesi	Telequinesis	텔레키네시스
+魔法空间	魔法空間	マジックルーム	Magic Room	Zone Magique	Magieraum	Magicozona	Zona Mágica	매직룸
+击落	擊落	うちおとす	Smack Down	Anti-Air	Katapult	Abbattimento	Antiaéreo	떨어뜨리기
+山岚摔	山嵐摔	やまあらし	Storm Throw	Yama Arashi	Bergsturm	Tempestretta	Llave Corsé	업어후리기
+烈焰溅射	烈焰濺射	はじけるほのお	Flame Burst	Rebondifeu	Funkenflug	Pirolancio	Pirotecnia	불꽃튀기기
+污泥波	污泥波	ヘドロウェーブ	Sludge Wave	Cradovague	Schlammwoge	Fangonda	Onda Tóxica	오물웨이브
+蝶舞	蝶舞	ちょうのまい	Quiver Dance	Papillodanse	Falterreigen	Eledanza	Danza Aleteo	나비춤
+重磅冲撞	重磅衝撞	ヘビーボンバー	Heavy Slam	Tacle Lourd	Rammboss	Pesobomba	Cuerpo Pesado	헤비봄버
+同步干扰	同步干擾	シンクロノイズ	Synchronoise	Synchropeine	Synchrolärm	Sincrumore	Sincrorruido	싱크로노이즈
+电球	電球	エレキボール	Electro Ball	Boule Élek	Elektroball	Energisfera	Bola Voltio	일렉트릭볼
+浸水	浸水	みずびたし	Soak	Détrempage	Überflutung	Inondazione	Anegar	물붓기
+蓄能焰袭	蓄能焰襲	ニトロチャージ	Flame Charge	Nitrocharge	Nitroladung	Nitrocarica	Nitrocarga	니트로차지
+盘蜷	盤蜷	とぐろをまく	Coil	Enroulement	Einrollen	Arrotola	Enrosque	똬리틀기
+下盘踢	下盤踢	ローキック	Low Sweep	Balayette	Fußtritt	Calciobasso	Puntapié	로킥
+酸液炸弹	酸液炸彈	アシッドボム	Acid Spray	Bombe Acide	Säurespeier	Acidobomba	Bomba Ácida	애시드봄
+欺诈	欺詐	イカサマ	Foul Play	Tricherie	Schmarotzer	Ripicca	Juego Sucio	속임수
+单纯光束	單純光束	シンプルビーム	Simple Beam	Rayon Simple	Wankelstrahl	Ondisinvolta	Onda Simple	심플빔
+找伙伴	找夥伴	なかまづくり	Entrainment	Ten-danse	Zwango	Saltamicizia	Danza Amiga	동료만들기
+您先请	您先請	おさきにどうぞ	After You	Après Vous	Galanterie	Cortesia	Cede Paso	당신먼저
+轮唱	輪唱	りんしょう	Round	Chant Canon	Kanon	Coro	Canon	돌림노래
+回声	回聲	エコーボイス	Echoed Voice	Écho	Widerhall	Echeggiavoce	Eco Voz	에코보이스
+逐步击破	逐步擊破	なしくずし	Chip Away	Attrition	Zermürben	Insidia	Guardia Baja	야금야금
+清除之烟	清除之煙	クリアスモッグ	Clear Smog	Bain de Smog	Klärsmog	Pulifumo	Niebla Clara	클리어스모그
+辅助力量	輔助力量	アシストパワー	Stored Power	Force Ajoutée	Kraftvorrat	Veicolaforza	Poder Reserva	어시스트파워
+快速防守	快速防守	ファストガード	Quick Guard	Prévention	Rapidschutz	Anticipo	Anticipo	퍼스트가드
+交换场地	交換場地	サイドチェンジ	Ally Switch	Interversion	Seitentausch	Cambiaposto	Cambio Banda	사이드체인지
+热水	熱水	ねっとう	Scald	Ébullition	Siedewasser	Idrovampata	Escaldar	열탕
+破壳	破殼	からをやぶる	Shell Smash	Exuviation	Hausbruch	Gettaguscio	Rompecoraza	껍질깨기
+治愈波动	治癒波動	いやしのはどう	Heal Pulse	Vibra Soin	Heilwoge	Ondasana	Pulso Cura	치유파동
+祸不单行	禍不單行	たたりめ	Hex	Châtiment	Bürde	Sciagura	Infortunio	병상첨병
+自由落体	自由落體	フリーフォール	Sky Drop	Chute Libre	Freier Fall	Cadutalibera	Caída Libre	프리폴
+换挡	換檔	ギアチェンジ	Shift Gear	Chgt Vitesse	Gangwechsel	Cambiomarcia	Cambio de Marcha	기어체인지
+巴投	巴投	ともえなげ	Circle Throw	Projection	Überkopfwurf	Ribaltiro	Llave Giro	배대뒤치기
+烧尽	燒盡	やきつくす	Incinerate	Calcination	Einäschern	Bruciatutto	Calcinación	불태우기
+延后	延後	さきおくり	Quash	À la Queue	Verzögerung	Spintone	Último Lugar	순서미루기
+杂技	雜技	アクロバット	Acrobatics	Acrobatie	Akrobatik	Acrobazia	Acróbata	애크러뱃
+镜面属性	鏡面屬性	ミラータイプ	Reflect Type	Copie Type	Typenspiegel	Riflettipo	Clonatipo	미러타입
+报仇	報仇	かたきうち	Retaliate	Vengeance	Heimzahlung	Nemesi	Represalia	원수갚기
+搏命	搏命	いのちがけ	Final Gambit	Tout ou Rien	Wagemut	Azzardo	Sacrificio	목숨걸기
+传递礼物	傳遞禮物	ギフトパス	Bestow	Passe-Cadeau	Offerte	Cediregalo	Ofrenda	기프트패스
+炼狱	煉獄	れんごく	Inferno	Feu d'Enfer	Inferno	Marchiatura	Infierno	연옥
+水之誓约	水之誓約	みずのちかい	Water Pledge	Aire d'Eau	Wassersäulen	Acquapatto	Voto Agua	물의맹세
+火之誓约	火之誓約	ほのおのちかい	Fire Pledge	Aire de Feu	Feuersäulen	Fiammapatto	Voto Fuego	불꽃의맹세
+草之誓约	草之誓約	くさのちかい	Grass Pledge	Aire d'Herbe	Pflanzensäulen	Erbapatto	Voto Planta	풀의맹세
+伏特替换	伏特替換	ボルトチェンジ	Volt Switch	Change Éclair	Voltwechsel	Invertivolt	Voltiocambio	볼트체인지
+虫之抵抗	蟲之抵抗	むしのていこう	Struggle Bug	Survinsecte	Käfertrutz	Entomoblocco	Estoicismo	벌레의저항
+重踏	重踏	じならし	Bulldoze	Piétisol	Dampfwalze	Battiterra	Terratemblor	땅고르기
+冰息	冰息	こおりのいぶき	Frost Breath	Souffle Glacé	Eisesodem	Alitogelido	Vaho Gélido	얼음숨결
+龙尾	龍尾	ドラゴンテール	Dragon Tail	Draco-Queue	Drachenrute	Codadrago	Cola Dragón	드래곤테일
+自我激励	自我激勵	ふるいたてる	Work Up	Rengorgement	Kraftschub	Cuordileone	Avivar	분발
+电网	電網	エレキネット	Electroweb	Toile Élek	Elektronetz	Elettrotela	Electrotela	일렉트릭네트
+疯狂伏特	瘋狂伏特	ワイルドボルト	Wild Charge	Éclair Fou	Stromstoß	Sprizzalampo	Voltio Cruel	와일드볼트
+直冲钻	直衝鑽	ドリルライナー	Drill Run	Tunnelier	Schlagbohrer	Giravvita	Taladradora	드릴라이너
+二连劈	二連劈	ダブルチョップ	Dual Chop	Double Baffe	Doppelhieb	Doppiocolpo	Golpe Bis	더블촙
+爱心印章	愛心印章	ハートスタンプ	Heart Stamp	Crève-Cœur	Herzstempel	Cuorestampo	Arrumaco	하트스탬프
+木角	木角	ウッドホーン	Horn Leech	Encornebois	Holzgeweih	Legnicorno	Asta Drenaje	우드호른
+圣剑	聖劍	せいなるつるぎ	Sacred Sword	Lame Sainte	Sanctoklinge	Spadasolenne	Espada Santa	성스러운칼
+贝壳刃	貝殼刃	シェルブレード	Razor Shell	Coquilame	Kalkklinge	Conchilama	Concha Filo	셸블레이드
+高温重压	高溫重壓	ヒートスタンプ	Heat Crash	Tacle Feu	Brandstempel	Marchiafuoco	Golpe Calor	히트스탬프
+青草搅拌器	青草攪拌器	グラスミキサー	Leaf Tornado	Phytomixeur	Grasmixer	Vorticerba	Ciclón de Hojas	그래스믹서
+疯狂滚压	瘋狂滾壓	ハードローラー	Steamroller	Bulldoboule	Quetschwalze	Rulloduro	Rodillo de Púas	하드롤러
+棉花防守	棉花防守	コットンガード	Cotton Guard	Cotogarde	Watteschild	Cotonscudo	Rizo Algodón	코튼가드
+暗黑爆破	暗黑爆破	ナイトバースト	Night Daze	Explonuit	Nachtflut	Urtoscuro	Pulso Noche	나이트버스트
+精神击破	精神擊破	サイコブレイク	Psystrike	Frappe Psy	Psychostoß	Psicobotta	Onda Mental	사이코브레이크
+扫尾拍打	掃尾拍打	スイープビンタ	Tail Slap	Plumo-Queue	Kehrschelle	Spazzasberla	Plumerazo	스위프뺨치기
+暴风	暴風	ぼうふう	Hurricane	Vent Violent	Orkan	Tifone	Vendaval	폭풍
+爆炸头突击	爆炸頭突擊	アフロブレイク	Head Charge	Peignée	Steinschädel	Ricciolata	Ariete	아프로브레이크
+齿轮飞盘	齒輪飛盤	ギアソーサー	Gear Grind	Lancécrou	Klikkdiskus	Ingracolpo	Rueda Doble	기어소서
+火焰弹	火焰彈	かえんだん	Searing Shot	Incendie	Flammenball	Sparafuoco	Bomba Ígnea	화염탄
+高科技光炮	高科技光炮	テクノバスター	Techno Blast	Techno-Buster	Techblaster	Tecnobotto	Tecno Shock	테크노버스터
+古老之歌	古老之歌	いにしえのうた	Relic Song	Chant Antique	Urgesang	Cantoantico	Canto Arcaico	옛노래
+神秘之剑	神秘之劍	しんぴのつるぎ	Secret Sword	Lame Ointe	Mystoschwert	Spadamistica	Sable Místico	신비의칼
+冰封世界	冰封世界	こごえるせかい	Glaciate	Ère Glaciaire	Eiszeit	Gelamondo	Mundo Gélido	얼다세계
+雷击	雷擊	らいげき	Bolt Strike	Charge Foudre	Blitzschlag	Lucesiluro	Ataque Fulgor	뇌격
+青焰	青焰	あおいほのお	Blue Flare	Flamme Bleue	Blauflammen	Fuocoblu	Llama Azul	푸른불꽃
+火之舞	火之舞	ほのおのまい	Fiery Dance	Danse du Feu	Feuerreigen	Voldifuoco	Danza Llama	불꽃춤
+冰冻伏特	冰凍伏特	フリーズボルト	Freeze Shock	Éclair Gelé	Frostvolt	Elettrogelo	Rayo Gélido	프리즈볼트
+极寒冷焰	極寒冷焰	コールドフレア	Ice Burn	Feu Glacé	Frosthauch	Vampagelida	Llama Gélida	콜드플레어
+大声咆哮	大聲咆哮	バークアウト	Snarl	Aboiement	Standpauke	Urlorabbia	Alarido	바크아웃
+冰柱坠击	冰柱墜擊	つららおとし	Icicle Crash	Chute Glace	Eiszapfhagel	Scagliagelo	Chuzos	고드름떨구기
+V热焰	V熱焰	Vジェネレート	V-create	Coup Victoire	V-Generator	Generatore V	V de Fuego	V제너레이트
+交错火焰	交錯火焰	クロスフレイム	Fusion Flare	Flamme Croix	Kreuzflamme	Incrofiamma	Llama Fusión	크로스플레임
+交错闪电	交錯閃電	クロスサンダー	Fusion Bolt	Éclair Croix	Kreuzdonner	Incrotuono	Rayo Fusión	크로스썬더
+飞身重压	飛身重壓	フライングプレス	Flying Press	Flying Press	Flying Press	Schiacciatuffo	Plancha Voladora	플라잉프레스
+掀榻榻米	掀榻榻米	たたみがえし	Mat Block	Tatamigaeshi	Tatami-Schild	Ribaltappeto	Escudo Tatami	마룻바닥세워막기
+打嗝	打嗝	ゲップ	Belch	Éructation	Rülpser	Rutto	Eructo	트림
+耕地	耕地	たがやす	Rototiller	Fertilisation	Pflüger	Aracampo	Fertilizante	일구기
+黏黏网	黏黏網	ねばねばネット	Sticky Web	Toile Gluante	Klebenetz	Rete Vischiosa	Red Viscosa	끈적끈적네트
+致命针刺	致命針刺	とどめばり	Fell Stinger	Dard Mortel	Stachelfinale	Pungiglione	Aguijón Letal	마지막일침
+潜灵奇袭	潛靈奇襲	ゴーストダイブ	Phantom Force	Hantise	Phantomkraft	Spettrotuffo	Golpe Fantasma	고스트다이브
+万圣夜	萬聖夜	ハロウィン	Trick-or-Treat	Halloween	Halloween	Halloween	Halloween	핼러윈
+战吼	戰吼	おたけび	Noble Roar	Râle Mâle	Kampfgebrüll	Urlo	Rugido de Guerra	부르짖기
+等离子浴	等離子浴	プラズマシャワー	Ion Deluge	DélugePlasmique	Plasmaschauer	Pioggiaplasma	Cortina Plasma	플라스마샤워
+抛物面充电	拋物面充電	パラボラチャージ	Parabolic Charge	Parabocharge	Parabolladung	Caricaparabola	Carga Parábola	파라볼라차지
+森林诅咒	森林詛咒	もりののろい	Forest's Curse	Maléfice Sylvain	Waldesfluch	Boscomalocchio	Condena Silvana	숲의저주
+落英缤纷	落英繽紛	はなふぶき	Petal Blizzard	Tempête Florale	Blütenwirbel	Fiortempesta	Tormenta Floral	꽃보라
+冷冻干燥	冷凍乾燥	フリーズドライ	Freeze-Dry	Lyophilisation	Gefriertrockner	Liofilizzazione	Liofilización	프리즈드라이
+魅惑之声	魅惑之聲	チャームボイス	Disarming Voice	Voix Enjôleuse	Säuselstimme	Incantavoce	Voz Cautivadora	차밍보이스
+抛下狠话	拋下狠話	すてゼリフ	Parting Shot	Dernier Mot	Abgangstirade	Monito	Última Palabra	막말내뱉기
+颠倒	顛倒	ひっくりかえす	Topsy-Turvy	Renversement	Invertigo	Sottosopra	Reversión	뒤집어엎기
+吸取之吻	吸取之吻	ドレインキッス	Draining Kiss	Vampibaiser	Diebeskuss	Assorbibacio	Beso Drenaje	드레인키스
+戏法防守	戲法防守	トリックガード	Crafty Shield	Vigilance	Trickschutz	Truccodifesa	Truco Defensa	트릭가드
+鲜花防守	鮮花防守	フラワーガード	Flower Shield	Garde Florale	Floraschutz	Fiordifesa	Defensa Floral	플라워가드
+青草场地	青草場地	グラスフィールド	Grassy Terrain	Champ Herbu	Grasfeld	Campo Erboso	Campo de Hierba	그래스필드
+薄雾场地	薄霧場地	ミストフィールド	Misty Terrain	Champ Brumeux	Nebelfeld	Campo Nebbioso	Campo de Niebla	미스트필드
+输电	輸電	そうでん	Electrify	Électrisation	Elektrifizierung	Elettrocontagio	Electrificación	송전
+嬉闹	嬉鬧	じゃれつく	Play Rough	Câlinerie	Knuddler	Carineria	Carantoña	치근거리기
+妖精之风	妖精之風	ようせいのかぜ	Fairy Wind	Vent Féérique	Feenbrise	Vento di Fata	Viento Feérico	요정의바람
+月亮之力	月亮之力	ムーンフォース	Moonblast	Pouvoir Lunaire	Mondgewalt	Forza Lunare	Fuerza Lunar	문포스
+爆音波	爆音波	ばくおんぱ	Boomburst	Bang Sonique	Überschallknall	Ondaboato	Estruendo	폭음파
+妖精之锁	妖精之鎖	フェアリーロック	Fairy Lock	Verrou Enchanté	Feenschloss	Blocco Fatato	Cerrojo Feérico	페어리록
+王者盾牌	王者盾牌	キングシールド	King's Shield	Bouclier Royal	Königsschild	Scudo Reale	Escudo Real	킹실드
+和睦相处	和睦相處	なかよくする	Play Nice	Camaraderie	Kameradschaft	Simpatia	Camaradería	친해지기
+密语	密語	ないしょばなし	Confide	Confidence	Vertrauenssache	Confidenza	Confidencia	비밀이야기
+钻石风暴	鑽石風暴	ダイヤストーム	Diamond Storm	Orage Adamantin	Diamantsturm	Diamantempesta	Torm. Diamantes	다이아스톰
+蒸汽爆炸	蒸汽爆炸	スチームバースト	Steam Eruption	Jet de Vapeur	Dampfschwall	Vaporscoppio	Chorro de Vapor	스팀버스트
+异次元洞	異次元洞	いじげんホール	Hyperspace Hole	TrouDimensionnel	Dimensionsloch	Forodimensionale	Paso Dimensional	다른차원홀
+飞水手里剑	飛水手裡劍	みずしゅりけん	Water Shuriken	Sheauriken	Wasser-Shuriken	Acqualame	Shuriken de Agua	물수리검
+魔法火焰	魔法火焰	マジカルフレイム	Mystical Fire	Feu Ensorcelé	Magieflamme	Magifiamma	Llama Embrujada	매지컬플레임
+尖刺防守	尖刺防守	ニードルガード	Spiky Shield	Pico-Défense	Schutzstacheln	Agodifesa	Barrera Espinosa	니들가드
+芳香薄雾	芳香薄霧	アロマミスト	Aromatic Mist	Brume Capiteuse	Duftwolke	Nebularoma	Niebla Aromática	아로마미스트
+怪异电波	怪異電波	かいでんぱ	Eerie Impulse	Ondes Étranges	Mystowellen	Elettromistero	Onda Anómala	괴전파
+毒液陷阱	毒液陷阱	ベノムトラップ	Venom Drench	Piège de Venin	Giftfalle	Velenotrappola	Trampa Venenosa	베놈트랩
+粉尘	粉塵	ふんじん	Powder	Nuée de Poudre	Pulverschleuder	Pulviscoppio	Polvo Explosivo	분진
+大地掌控	大地掌控	ジオコントロール	Geomancy	Géo-Contrôle	Geokontrolle	Geocontrollo	Geocontrol	지오컨트롤
+磁场操控	磁場操控	じばそうさ	Magnetic Flux	Magné-Contrôle	Magnetregler	Controllo Polare	Aura Magnética	자기장조작
+欢乐时光	歡樂時光	ハッピータイム	Happy Hour	Étrennes	Goldene Zeiten	Cuccagna	Paga Extra	해피타임
+电气场地	電氣場地	エレキフィールド	Electric Terrain	Champ Électrifié	Elektrofeld	Campo Elettrico	Campo Eléctrico	일렉트릭필드
+魔法闪耀	魔法閃耀	マジカルシャイン	Dazzling Gleam	Éclat Magique	Zauberschein	Magibrillio	Brillo Mágico	매지컬샤인
+庆祝	慶祝	おいわい	Celebrate	Célébration	Ehrentag	Auguri	Celebración	축하
+牵手	牽手	てをつなぐ	Hold Hands	Mains Jointes	Händchenhalten	Mano nella Mano	Manos Juntas	손에손잡기
+圆瞳	圓瞳	つぶらなひとみ	Baby-Doll Eyes	Regard Touchant	Kulleraugen	Occhioni Teneri	Ojitos Tiernos	초롱초롱눈동자
+蹭蹭脸颊	蹭蹭臉頰	ほっぺすりすり	Nuzzle	Frotte-Frimousse	Wangenrubbler	Elettrococcola	Moflete Estático	볼부비부비
+手下留情	手下留情	てかげん	Hold Back	Retenue	Zurückhaltung	Riguardo	Clemencia	적당히손봐주기
+死缠烂打	死纏爛打	まとわりつく	Infestation	Harcèlement	Plage	Assillo	Acoso	엉겨붙기
+增强拳	增強拳	グロウパンチ	Power-Up Punch	Poing Boost	Steigerungshieb	Crescipugno	Puño Incremento	그로우펀치
+死亡之翼	死亡之翼	デスウイング	Oblivion Wing	Mort-Ailes	Unheilsschwingen	Ali del Fato	Ala Mortífera	데스윙
+千箭齐发	千箭齊發	サウザンアロー	Thousand Arrows	Myria-Flèches	Tausend Pfeile	Mille Frecce	Mil Flechas	사우전드애로
+千波激荡	千波激盪	サウザンウェーブ	Thousand Waves	Myria-Vagues	Tausend Wellen	Mille Onde	Mil Temblores	사우전드웨이브
+大地神力	大地神力	グランドフォース	Land's Wrath	Force Chtonienne	Bodengewalt	Forza Tellurica	Fuerza Telúrica	그라운드포스
+破灭之光	破滅之光	はめつのひかり	Light of Ruin	Lumière du Néant	Lux Calamitatis	Luce Nefasta	Luz Aniquiladora	파멸의빛
+根源波动	根源波動	こんげんのはどう	Origin Pulse	Onde Originelle	Ursprungswoge	Primopulsar	Pulso Primigenio	근원의파동
+断崖之剑	斷崖之劍	だんがいのつるぎ	Precipice Blades	Lame Pangéenne	Abgrundsklinge	Spade Telluriche	Filo del Abismo	단애의칼
+画龙点睛	畫龍點睛	ガリョウテンセイ	Dragon Ascent	Draco Ascension	Zenitstürmer	Ascesa del Drago	Ascenso Draco	화룡점정
+异次元猛攻	異次元猛攻	いじげんラッシュ	Hyperspace Fury	Furie Dimension	Dimensionswahn	Urtodimensionale	Cerco Dimensión	다른차원러시
+究极无敌大冲撞	究極無敵大衝撞	ウルトラダッシュアタック	Breakneck Blitz	Turbo-Charge Bulldozer	Hyper-Sprintangriff	Carica Travolgente	Carrera Arrolladora	울트라대시어택
+全力无双激烈拳	全力無雙激烈拳	ぜんりょくむそうげきれつけん	All-Out Pummeling	Combo Hyper-Furie	Fulminante Faustschläge	Iperscarica Furiosa	Ráfaga Demoledora	전력무쌍격렬권
+极速俯冲轰烈撞	極速俯衝轟烈撞	ファイナルダイブクラッシュ	Supersonic Skystrike	Piqué Supersonique	Finaler Steilflug	Picchiata Devastante	Picado Supersónico	파이널다이브클래시
+强酸剧毒灭绝雨	強酸劇毒滅絕雨	アシッドポイズンデリート	Acid Downpour	Déluge Causti-Toxique	Vernichtender Säureregen	Acidiluvio Corrosivo	Diluvio Corrosivo	애시드포이즌딜리트
+地隆啸天大终结	地隆嘯天大終結	ライジングランドオーバー	Tectonic Rage	Éruption Géo-Sismique	Seismische Eruption	Furore della Terra	Barrena Telúrica	라이징랜드오버
+毁天灭地巨岩坠	毀天滅地巨岩墜	ワールズエンドフォール	Continental Crush	Apocalypse Gigalithique	Apokalyptische Steinpresse	Gigamacigno Polverizzante	Aplastamiento Gigalítico	월즈엔드폴
+绝对捕食回旋斩	絕對捕食迴旋斬	ぜったいほしょくかいてんざん	Savage Spin-Out	Cocon Fatal	Wirbelnder Insektenhieb	Bozzolo Fatale	Guadaña Sedosa	절대포식회전참
+无尽暗夜之诱惑	無盡暗夜之誘惑	むげんあんやへのいざない	Never-Ending Nightmare	Appel des Ombres Éternelles	Ewige Nacht	Abbraccio Spettrale	Presa Espectral	무한암야로의유인
+超绝螺旋连击	超絕螺旋連擊	ちょうぜつらせんれんげき	Corkscrew Crash	Vrille Maximum	Turbo-Spiralkombo	Spirale Perforante	Hélice Trepanadora	초월나선연격
+超强极限爆焰弹	超強極限爆焰彈	ダイナミックフルフレイム	Inferno Overdrive	Pyro-Explosion Cataclysmique	Dynamische Maxiflamme	Fiammobomba Detonante	Hecatombe Pírica	다이내믹풀플레임
+超级水流大漩涡	超級水流大漩渦	スーパーアクアトルネード	Hydro Vortex	Super Tourbillon Abyssal	Super-Wassertornado	Idrovortice Abissale	Hidrovórtice Abisal	슈퍼아쿠아토네이도
+绚烂缤纷花怒放	絢爛繽紛花怒放	ブルームシャインエクストラ	Bloom Doom	Pétalexplosion Éblouissante	Brillante Blütenpracht	Floriscoppio Sfolgorante	Megatón Floral	블룸샤인엑스트라
+终极伏特狂雷闪	終極伏特狂雷閃	スパーキングギガボルト	Gigavolt Havoc	Fulguro-Lance Gigavolt	Gigavolt-Funkensalve	Gigascarica Folgorante	Gigavoltio Destructor	스파킹기가볼트
+至高精神破坏波	至高精神破壞波	マキシマムサイブレイカー	Shattered Psyche	Psycho-Pulvérisation EX	Psycho-Schmetterschlag	Impatto Psicocinetico	Disruptor Psíquico	맥시멈사이브레이커
+激狂大地万里冰	激狂大地萬里冰	レイジングジオフリーズ	Subzero Slammer	Laser Cryogénique	Tobender Geofrost	Criodistruzione Polare	Crioaliento Despiadado	레이징지오프리즈
+究极巨龙震天地	究極巨龍震天地	アルティメットドラゴンバーン	Devastating Drake	Chaos Draconique	Drastisches Drachendröhnen	Dragoschianto Finale	Dracoaliento Devastador	얼티메이트드래곤번
+黑洞吞噬万物灭	黑洞吞噬萬物滅	ブラックホールイクリプス	Black Hole Eclipse	Trou Noir des Ombres	Schwarzes Loch des Grauens	Buco Nero del Non Ritorno	Agujero Negro Aniquilador	블랙홀이클립스
+可爱星星飞天撞	可愛星星飛天撞	ラブリースターインパクト	Twinkle Tackle	Impact Choupinova	Entzückender Sternenstoß	Astroimpatto Fatato	Arrumaco Sideral	러블리스타임팩트
+皮卡皮卡必杀击	皮卡皮卡必殺擊	ひっさつのピカチュート	Catastropika	Pikachute Foudroyante	Perfektes Pika-Projektil	Super Pikaboom	Pikavoltio Letal	필살피카슛
+集沙	集沙	すなあつめ	Shore Up	Amass'Sable	Sandsammler	Sabbiaccumulo	Recogearena	모래모으기
+迎头一击	迎頭一擊	であいがしら	First Impression	Escarmouche	Überrumpler	Schermaglia	Escaramuza	만나자마자
+碉堡	碉堡	トーチカ	Baneful Bunker	Blockhaus	Bunker	Fortino	Búnker	토치카
+缝影	縫影	かげぬい	Spirit Shackle	Tisse Ombre	Schattenfessel	Cucitura d'Ombra	Puntada Sombría	그림자꿰매기
+DD金勾臂	DD金勾臂	DDラリアット	Darkest Lariat	Dark Lariat	Dark Lariat	Braccioteso	Lariat Oscuro	DD래리어트
+泡影的咏叹调	泡影的詠歎調	うたかたのアリア	Sparkling Aria	Aria de l'Écume	Schaumserenade	Canto Effimero	Aria Burbuja	물거품아리아
+冰锤	冰錘	アイスハンマー	Ice Hammer	Marteau de Glace	Eishammer	Martelgelo	Martillo Hielo	아이스해머
+花疗	花療	フラワーヒール	Floral Healing	Soin Floral	Florakur	Cura Floreale	Cura Floral	플라워힐
+十万马力	十萬馬力	10まんばりき	High Horsepower	Cavalerie Lourde	Pferdestärke	Forza Equina	Fuerza Equina	10만마력
+吸取力量	吸取力量	ちからをすいとる	Strength Sap	Vol-Force	Kraftabsorber	Assorbiforza	Absorbefuerza	힘흡수
+日光刃	日光刃	ソーラーブレード	Solar Blade	Lame Solaire	Solarklinge	Lama Solare	Cuchilla Solar	솔라블레이드
+树叶	樹葉	このは	Leafage	Feuillage	Blattwerk	Fogliame	Follaje	나뭇잎
+聚光灯	聚光燈	スポットライト	Spotlight	Projecteur	Rampenlicht	Riflettore	Foco	스포트라이트
+毒丝	毒絲	どくのいと	Toxic Thread	Fil Toxique	Giftfaden	Velenotela	Hilo Venenoso	독실
+磨砺	磨礪	とぎすます	Laser Focus	Affilage	Konzentration	Concentrazione	Aguzar	예민해지기
+辅助齿轮	輔助齒輪	アシストギア	Gear Up	Engrenage	Hilfsmechanik	Marciainpiù	Piñón Auxiliar	어시스트기어
+地狱突刺	地獄突刺	じごくづき	Throat Chop	Exécu-Son	Neck Strike	Colpo Infernale	Golpe Mordaza	지옥찌르기
+花粉团	花粉團	かふんだんご	Pollen Puff	Boule Pollen	Pollenknödel	Sferapolline	Bola de Polen	꽃가루경단
+掷锚	擲錨	アンカーショット	Anchor Shot	Ancrage	Ankerschuss	Colpo d'Ancora	Anclaje	앵커숏
+精神场地	精神場地	サイコフィールド	Psychic Terrain	Champ Psychique	Psychofeld	Campo Psichico	Campo Psíquico	사이코필드
+猛扑	猛撲	とびかかる	Lunge	Furie-Bond	Anfallen	Assalto	Plancha	덤벼들기
+火焰鞭	火焰鞭	ほのおのムチ	Fire Lash	Fouet de Feu	Feuerpeitsche	Frusta di Fuoco	Látigo Ígneo	불꽃채찍
+嚣张	囂張	つけあがる	Power Trip	Arrogance	Überheblichkeit	Tracotanza	Chulería	기어오르기
+燃尽	燃盡	もえつきる	Burn Up	Flamme Ultime	Ausbrennen	Ultima Fiamma	Llama Final	불사르기
+速度互换	速度互換	スピードスワップ	Speed Swap	Permuvitesse	Initiativetausch	Velociscambio	Cambia Velocidad	스피드스웹
+修长之角	修長之角	スマートホーン	Smart Strike	Estocorne	Schmalhorn	Sottilcorno	Cuerno Certero	스마트호른
+净化	淨化	じょうか	Purify	Purification	Läuterung	Purificazione	Purificación	정화
+觉醒之舞	覺醒之舞	めざめるダンス	Revelation Dance	Danse Éveil	Wecktanz	Mutadanza	Danza Despertar	잠재댄스
+核心惩罚者	核心懲罰者	コアパニッシャー	Core Enforcer	Sanction Suprême	Sanktionskern	Nucleocastigo	Núcleo Castigo	코어퍼니셔
+热带踢	熱帶踢	トロピカルキック	Trop Kick	Botte Sucrette	Tropenkick	Tropicalcio	Patada Tropical	트로피컬킥
+号令	號令	さいはい	Instruct	Sommation	Kommando	Imposizione	Mandato	지휘
+鸟嘴加农炮	鳥嘴加農炮	くちばしキャノン	Beak Blast	Bec-Canon	Schnabelkanone	Cannonbecco	Pico Cañón	부리캐논
+鳞片噪音	鱗片噪音	スケイルノイズ	Clanging Scales	Vibrécaille	Schuppenrasseln	Clamorsquame	Fragor Escamas	스케일노이즈
+龙锤	龍錘	ドラゴンハンマー	Dragon Hammer	Draco-Marteau	Drachenhammer	Marteldrago	Martillo Dragón	드래곤해머
+狂舞挥打	狂舞揮打	ぶんまわす	Brutal Swing	Centrifugifle	Wirbler	Vorticolpo	Giro Vil	세차게휘두르기
+极光幕	極光幕	オーロラベール	Aurora Veil	Voile Aurore	Auroraschleier	Velaurora	Velo Aurora	오로라베일
+遮天蔽日暗影箭	遮天蔽日暗影箭	シャドーアローズストライク	Sinister Arrow Raid	Fureur des Plumes Spectrales	Schatten-Pfeilregen	Dardoassalto Spettrale	Aluvión de Flechas Sombrías	섀도애로우즈스트라이크
+极恶飞跃粉碎击	極惡飛躍粉碎擊	ハイパーダーククラッシャー	Malicious Moonsault	Dark Body Press	Hyper Dark Crusher	Iperschianto delle Tenebre	Hiperplancha Oscura	하이퍼다크크러셔
+海神庄严交响乐	海神莊嚴交響樂	わだつみのシンフォニア	Oceanic Operetta	Symphonie des Ondines	Grandiose Meeressymphonie	Sinfonia del Mare	Sinfonía de la Diva Marina	바다의심포니
+巨人卫士・阿罗拉	巨人衛士・阿羅拉	ガーディアン・デ・アローラ	Guardian of Alola	Colère du Gardien d'Alola	Alolas Wächter	Collera del Guardiano	Cólera del Guardián	알로라의수호자
+七星夺魂腿	七星奪魂腿	しちせいだっこんたい	Soul-Stealing 7-Star Strike	Fauche-Âme des Sept Étoiles	Sternbild des Seelenraubes	Colpo Eptastellare Rubanima	Constelación Robaalmas	칠성탈혼퇴
+驾雷驭电戏冲浪	駕雷馭電戲衝浪	ライトニングサーフライド	Stoked Sparksurfer	Électro-Surf Survolté	Blitz-Wellenritt	Elettrosurf Folgorante	Surfeo Galvánico	라이트닝서프라이드
+认真起来大爆击	認真起來大爆擊	ほんきをだす こうげき	Pulverizing Pancake	Gare au Ronflex	Schluss mit lustig	Adesso Faccio sul Serio	Arrojo Intempestivo	진심의공격
+九彩升华齐聚顶	九彩昇華齊聚頂	ナインエボルブースト	Extreme Evoboost	Neuf pour Un	Macht der Neun	Potenziamento Eevolutivo	Novena Potencia	나인이볼부스트
+起源超新星大爆炸	起源超新星大爆炸	オリジンズスーパーノヴァ	Genesis Supernova	Supernova Originelle	Supernova des Ursprungs	Supernova delle Origini	Supernova Original	오리진즈슈퍼노바
+陷阱甲壳	陷阱甲殼	トラップシェル	Shell Trap	Carapiège	Panzerfalle	Gusciotrappola	Coraza Trampa	트랩셸
+花朵加农炮	花朵加農炮	フルールカノン	Fleur Cannon	Canon Floral	Kanonenbouquet	Cannonfiore	Cañón Floral	플뢰르캐논
+精神之牙	精神之牙	サイコファング	Psychic Fangs	Psycho-Croc	Psychobeißer	Psicozanna	Psicocolmillo	사이코팽
+跺脚	跺腳	じだんだ	Stomping Tantrum	Trépignement	Fruststampfer	Battipiedi	Pataleta	분함의발구르기
+暗影之骨	暗影之骨	シャドーボーン	Shadow Bone	Os'Ombre	Schattenknochen	Ossotetro	Hueso Sombrío	섀도본
+冲岩	衝岩	アクセルロック	Accelerock	Vif Roc	Turbofelsen	Rocciarapida	Roca Veloz	액셀록
+水流裂破	水流裂破	アクアブレイク	Liquidation	Aqua-Brèche	Aquadurchstoß	Idrobreccia	Hidroariete	아쿠아브레이크
+棱镜镭射	稜鏡鐳射	プリズムレーザー	Prismatic Laser	Laser Prisme	Prisma-Laser	Prismalaser	Láser Prisma	프리즘레이저
+暗影偷盗	暗影偷盜	シャドースチール	Spectral Thief	Clepto-Mânes	Diebesschatten	Ombrafurto	Robasombra	섀도스틸
+流星闪冲	流星閃衝	メテオドライブ	Sunsteel Strike	Choc Météore	Stahlgestirn	Astrocarica	Meteoimpacto	메테오드라이브
+暗影之光	暗影之光	シャドーレイ	Moongeist Beam	Rayon Spectral	Schattenstrahl	Raggio d'Ombra	Rayo Umbrío	섀도레이
+泪眼汪汪	淚眼汪汪	なみだめ	Tearful Look	Larme à l'Œil	Tränendrüse	Occhionilucidi	Ojos Llorosos	눈물그렁그렁
+麻麻刺刺	麻麻刺刺	びりびりちくちく	Zing Zap	Électrikipik	Elektropikser	Elettropizzico	Electropunzada	찌리리따끔따끔
+自然之怒	自然之怒	しぜんのいかり	Nature's Madness	Ire de la Nature	Naturzorn	Ira della Natura	Furia Natural	자연의분노
+多属性攻击	多屬性攻擊	マルチアタック	Multi-Attack	Coup Varia-Type	Multi-Angriff	Multiattacco	Multiataque	멀티어택
+千万伏特	千萬伏特	1000まんボルト	10,000,000 Volt Thunderbolt	Giga-Tonnerre	Tausendfacher Donnerblitz	Iperfulmine	Gigarrayo Fulminante	1000만볼트
+光子喷涌	光子噴湧	フォトンゲイザー	Photon Geyser	Photo-Geyser	Photonen-Geysir	Geyser Fotonico	Géiser Fotónico	포톤가이저
+惊爆大头	驚爆大頭	ビックリヘッド	Mind Blown	Caboche-Kaboum	Knallkopf	Sbalorditeata	Cabeza Sorpresa	깜짝헤드
+等离子闪电拳	等離子閃電拳	プラズマフィスト	Plasma Fists	Plasma Punch	Plasmafäuste	Pugni Plasma	Puños Plasma	플라스마피스트
+炽魂热舞烈音爆	熾魂熱舞烈音爆	ブレイジングソウルビート	Clangorous Soulblaze	Dracacophonie Flamboyante	Rasselnder Seelentanz	Dracofonia Divampante	Estruendo Implacable	브레이징소울비트
+狼啸石牙飓风暴	狼嘯石牙颶風暴	ラジアルエッジストーム	Splintered Stormshards	Hurlement des Roches-Lames	Fataler Steinregen	Litotempesta Radiale	Tempestad Rocosa	레이디얼에지스톰
+日光回旋下苍穹	日光迴旋下蒼穹	サンシャインスマッシャー	Searing Sunraze Smash	Hélio Choc Dévastateur	Schmetternde Sonnenwalze	Supercollisione Solare	Embestida Solar	선샤인스매셔
+月华飞溅落灵霄	月華飛濺落靈霄	ムーンライトブラスター	Menacing Moonraze Maelstrom	Rayons Séléno-Explosifs	Geballter Mondlaser	Deflagrazione Lunare	Deflagración Lunar	문라이트블래스터
+焚天灭世炽光爆	焚天滅世熾光爆	てんこがすめつぼうのひかり	Light That Burns The Sky	Apocalypsis Luminis	Licht des Erlöschens	Fotodistruzione Apocalittica	Fotodestrucción Apocalíptica	하늘을태우는멸망의빛
+亲密无间大乱揍	親密無間大亂揍	ぽかぼかフレンドタイム	Let's Snuggle Forever	Patati-Patattrape	Herzliche Knuddelkloppe	Dolcesacco di Botte	Somanta Amistosa	투닥투닥프렌드타임
+电电加速	電電加速	ばちばちアクセル	Zippy Zap	Pika-Sprint	Britzelturbo	Sprintaboom	Pikaturbo	파찌파찌액셀
+滔滔冲浪	滔滔衝浪	ざぶざぶサーフ	Splishy Splash	Pika-Splash	Plätschersurfer	Surfasplash	Salpikasurf	참방참방서핑
+飘飘坠落	飄飄墜落	ふわふわフォール	Floaty Fall	Pika-Piqué	Schwebesturz	Piombaflap	Pikapicado	둥실둥실폴
+闪闪雷光	閃閃雷光	ピカピカサンダー	Pika Papow	Pika-Fracas	Pika-Flash	Pikasaetta	Pikatormenta	피카피카썬더
+活活气泡	活活氣泡	いきいきバブル	Bouncy Bubble	Évo-Thalasso	Blubbsauger	Bollaslurp	Vapodrenaje	생생버블
+麻麻电击	麻麻電擊	びりびりエレキ	Buzzy Buzz	Évo-Dynamo	Knisterladung	Elettrozap	Joltioparálisis	찌릿찌릿일렉
+熊熊火爆	熊熊火爆	めらめらバーン	Sizzly Slide	Évo-Flambo	Flackerbrand	Fiammabam	Flarembestida	이글이글번
+哗哗气场	嘩嘩氣場	どばどばオーラ	Glitzy Glow	Évo-Psycho	Pulsieraura	Auraswoosh	Espeaura	콸콸오라
+坏坏领域	壞壞領域	わるわるゾーン	Baddy Bad	Évo-Ténébro	Quälzone	Zona Buiabuia	Umbreozona	아그아그존
+茁茁轰炸	茁茁轟炸	すくすくボンバー	Sappy Seed	Évo-Écolo	Sprießbomben	Bombafrush	Leafitobombas	쑥쑥봄버
+冰冰霜冻	冰冰霜凍	こちこちフロスト	Freezy Frost	Évo-Congélo	Klirrfrost	Scricchiagelo	Glaceoprisma	꽁꽁프로스트
+亮亮风暴	亮亮風暴	きらきらストーム	Sparkly Swirl	Évo-Fabulo	Glitzersturm	Sbrilluccibufera	Sylveotornado	반짝반짝스톰
+砰砰击破	砰砰擊破	ブイブイブレイク	Veevee Volley	Évo-Chardasso	Evo-Crash	Eeveempatto	Eevimpacto	브이브이브레이크
+钢拳双击	鋼拳雙擊	ダブルパンツァー	Double Iron Bash	Écrous d'Poing	Panzerfäuste	Pugni Corazzati	Ferropuño Doble	더블펀처
+极巨攻击	極巨攻擊	ダイアタック	Max Strike	Normalomax	Dyna-Angriff	Dynattacco	Maxiataque	다이어택
+极巨拳斗	極巨拳斗	ダイナックル	Max Knuckle	Pugilomax	Dyna-Faust	Dynapugno	Maxipuño	다이너클
+极巨飞冲	極巨飛衝	ダイジェット	Max Airstream	Aéromax	Dyna-Düse	Dynajet	Maxiciclón	다이제트
+极巨酸毒	極巨酸毒	ダイアシッド	Max Ooze	Toxinomax	Dyna-Giftschwall	Dynacorrosione	Maxiácido	다이애시드
+极巨大地	極巨大地	ダイアース	Max Quake	Sismomax	Dyna-Erdstoß	Dynasisma	Maxitemblor	다이어스
+极巨岩石	極巨岩石	ダイロック	Max Rockfall	Lithomax	Dyna-Brocken	Dynamacigno	Maxilito	다이록
+极巨虫蛊	極巨蟲蠱	ダイワーム	Max Flutterby	Insectomax	Dyna-Schwarm	Dynainsetto	Maxinsecto	다이웜
+极巨幽魂	極巨幽魂	ダイホロウ	Max Phantasm	Spectromax	Dyna-Spuk	Dynavuoto	Maxiespectro	다이할로우
+极巨钢铁	極巨鋼鐵	ダイスチル	Max Steelspike	Métallomax	Dyna-Stahlzacken	Dynametallo	Maximetal	다이스틸
+极巨火爆	極巨火爆	ダイバーン	Max Flare	Pyromax	Dyna-Brand	Dynafiammata	Maxignición	다이번
+极巨水流	極巨水流	ダイストリーム	Max Geyser	Hydromax	Dyna-Flut	Dynaflusso	Maxichorro	다이스트림
+极巨草原	極巨草原	ダイソウゲン	Max Overgrowth	Phytomax	Dyna-Flora	Dynaflora	Maxiflora	다이그래스
+极巨闪电	極巨閃電	ダイサンダー	Max Lightning	Fulguromax	Dyna-Gewitter	Dynasaetta	Maxitormenta	다이썬더
+极巨超能	極巨超能	ダイサイコ	Max Mindstorm	Psychomax	Dyna-Kinese	Dynapsiche	Maxionda	다이사이코
+极巨冰雪	極巨冰雪	ダイアイス	Max Hailstorm	Cryomax	Dyna-Frost	Dynagelo	Maxihelada	다이아이스
+极巨龙骑	極巨龍騎	ダイドラグーン	Max Wyrmwind	Dracomax	Dyna-Wyrm	Dynadragone	Maxidraco	다이드라군
+极巨恶霸	極巨惡霸	ダイアーク	Max Darkness	Sinistromax	Dyna-Dunkel	Dynatenebre	Maxisombra	다이아크
+极巨妖精	極巨妖精	ダイフェアリー	Max Starfall	Enchantomax	Dyna-Zauber	Dynafata	Maxiestela	다이페어리
+极巨防壁	極巨防壁	ダイウォール	Max Guard	Gardomax	Dyna-Wall	Dynabarriera	Maxibarrera	다이월
+超极巨灰飞鞭灭	超極巨灰飛鞭滅	キョダイベンタツ	G-Max Vine Lash	Fouet G-Max	Giga-Geißel	Gigasferzata	Gigalianas	거다이편달
+超极巨地狱灭焰	超極巨地獄滅焰	キョダイゴクエン	G-Max Wildfire	Fournaise G-Max	Giga-Feuerflug	Gigavampa	Gigallamarada	거다이옥염
+超极巨水炮轰灭	超極巨水砲轟滅	キョダイホウゲキ	G-Max Cannonade	Canonnade G-Max	Giga-Beschuss	Gigacannonata	Gigacañonazo	거다이포격
+超极巨蝶影蛊惑	超極巨蝶影蠱惑	キョダイコワク	G-Max Befuddle	Illusion G-Max	Giga-Benebelung	Gigastupore	Gigaestupor	거다이고혹
+超极巨万雷轰顶	超極巨萬雷轟頂	キョダイバンライ	G-Max Volt Crash	Foudre G-Max	Giga-Blitzhagel	Gigapikafolgori	Gigatronada	거다이만뢰
+超极巨特大金币	超極巨特大金幣	キョダイコバン	G-Max Gold Rush	Pactole G-Max	Giga-Münzregen	Gigamonete	Gigamonedas	거다이금화
+超极巨会心一击	超極巨會心一擊	キョダイシンゲキ	G-Max Chi Strike	Frappe G-Max	Giga-Fokusschlag	Gigapugnointuito	Gigapuñición	거다이회심격
+超极巨幻影幽魂	超極巨幻影幽魂	キョダイゲンエイ	G-Max Terror	Hantise G-Max	Giga-Spuksperre	Gigaillusione	Gigaaparición	거다이환영
+超极巨激漩泡涡	超極巨激漩泡渦	キョダイホウマツ	G-Max Foam Burst	Bulles G-Max	Giga-Schaumbad	Gigaschiuma	Gigaespuma	거다이포말
+超极巨极光旋律	超極巨極光旋律	キョダイセンリツ	G-Max Resonance	Résonance G-Max	Giga-Melodie	Gigamelodia	Gigamelodía	거다이선율
+超极巨热情拥抱	超極巨熱情擁抱	キョダイホーヨー	G-Max Cuddle	Câlin G-Max	Giga-Gekuschel	Gigabbraccio	Gigaternura	거다이포옹
+超极巨资源再生	超極巨資源再生	キョダイサイセイ	G-Max Replenish	Récolte G-Max	Giga-Recycling	Gigarinnovamento	Gigarreciclaje	거다이재생
+超极巨臭气冲天	超極巨臭氣沖天	キョダイシュウキ	G-Max Malodor	Pestilence G-Max	Giga-Gestank	Gigafetore	Gigapestilencia	거다이악취
+超极巨液金熔击	超極巨液金熔擊	キョダイユウゲキ	G-Max Meltdown	Fonte G-Max	Giga-Schmelze	Gigaliquefazione	Gigafundido	거다이융격
+超极巨狂擂乱打	超極巨狂擂亂打	キョダイコランダ	G-Max Drum Solo	Percussion G-Max	Giga-Getrommel	Gigarullio	Gigarredoble	거다이난타
+超极巨破阵火球	超極巨破陣火球	キョダイカキュウ	G-Max Fireball	Pyroball G-Max	Giga-Brandball	Gigafiammopalla	Gigaesfera Ígnea	거다이화염구
+超极巨狙击神射	超極巨狙擊神射	キョダイソゲキ	G-Max Hydrosnipe	Gâchette G-Max	Giga-Schütze	Gigasparomirato	Gigadisparo	거다이저격
+超极巨旋风袭卷	超極巨旋風襲捲	キョダイフウゲキ	G-Max Wind Rage	Rafale G-Max	Giga-Sturmstoß	Gigaciclone	Gigahuracán	거다이풍격
+超极巨天道七星	超極巨天道七星	キョダイテンドウ	G-Max Gravitas	Ondes G-Max	Giga-Astrowellen	Gigagravitoforza	Gigabóveda	거다이천도
+超极巨岩阵以待	超極巨岩陣以待	キョダイガンジン	G-Max Stonesurge	Récif G-Max	Giga-Geröll	Gigarocciagetto	Gigatrampa Rocas	거다이암진
+超极巨炎石喷发	超極巨炎石噴發	キョダイフンセキ	G-Max Volcalith	Téphra G-Max	Giga-Schlacke	Gigalapilli	Gigarroca Ígnea	거다이분석
+超极巨酸不溜丟	超極巨酸不溜丟	キョダイサンゲキ	G-Max Tartness	Corrosion G-Max	Giga-Säureguss	Gigattaccoacido	Gigacorrosión	거다이산격
+超极巨琼浆玉液	超極巨瓊漿玉液	キョダイカンロ	G-Max Sweetness	Nectar G-Max	Giga-Nektarflut	Gigambrosia	Giganéctar	거다이감로
+超极巨沙尘漫天	超極巨沙塵漫天	キョダイサジン	G-Max Sandblast	Enlisement G-Max	Giga-Sandstoß	Gigavortisabbia	Gigapolvareda	거다이사진
+超极巨异毒电场	超極巨異毒電場	キョダイカンデン	G-Max Stun Shock	Choc G-Max	Giga-Voltschlag	Gigatoxiscossa	Gigadescarga	거다이감전
+超极巨百火焚野	超極巨百火焚野	キョダイヒャッカ	G-Max Centiferno	Combustion G-Max	Giga-Feuerkessel	Gigamillefiamme	Gigacienfuegos	거다이백화
+超极巨万雷轰顶	超極巨天譴雷誅	キョダイテンバツ	G-Max Smite	Sentence G-Max	Giga-Sanktion	Gigacastigo	Gigacastigo	거다이천벌
+超极巨睡魔降临	超極巨睡魔降臨	キョダイスイマ	G-Max Snooze	Torpeur G-Max	Giga-Gähnzwang	Gigatorpore	Gigasopor	거다이수마
+超极巨幸福圆满	超極巨幸福圓滿	キョダイダンエン	G-Max Finale	Cure G-Max	Giga-Lichtblick	Gigagranfinale	Gigacolofón	거다이단원
+超极巨钢铁阵法	超極巨鋼鐵陣法	キョダイコウジン	G-Max Steelsurge	Percée G-Max	Giga-Stahlschlag	Gigaferroaculei	Gigatrampa Acero	거다이강철진
+超极巨劣化衰变	超極巨劣化衰變	キョダイゲンスイ	G-Max Depletion	Usure G-Max	Giga-Dämpfer	Gigalogoramento	Gigadesgaste	거다이감쇠
+超极巨夺命一击	超極巨奪命一擊	キョダイイチゲキ	G-Max One Blow	Coup Final G-Max	Giga-Einzelhieb	Gigasingolcolpo	Gigagolpe Brusco	거다이일격
+超极巨流水连击	超極巨流水連擊	キョダイレンゲキ	G-Max Rapid Flow	Multicoup G-Max	Giga-Multihieb	Gigapluricolpo	Gigagolpe Fluido	거다이연격
+万有引力	萬有引力	Gのちから	Grav Apple	Force G	Gravitation	Forza G	Fuerza G	G의힘
+铁滚轮	鐵滾輪	アイアンローラー	Steel Roller	Métalliroue	Eisenwalze	Ferrorullo	Allanador Férreo	아이언롤러
+星碎	星碎	アストラルビット	Astral Barrage	Éclat Spectral	Astralfragmente	Schegge Astrali	Orbes Espectro	아스트랄비트
+暗冥强击	暗冥強擊	あんこくきょうだ	Wicked Blow	Poing Obscur	Finstertreffer	Pugnotenebra	Golpe Oscuro	암흑강타
+冰冷视线	冰冷視線	いてつくしせん	Freezing Glare	Regard Glaçant	Eisiger Blick	Sguardo Gelido	Mirada Heladora	얼어붙는시선
+生命水滴	生命水滴	いのちのしずく	Life Dew	Fontaine de Vie	Lebenstropfen	Goccia Vitale	Gota Vital	생명의물방울
+泄愤	洩憤	うっぷんばらし	Lash Out	Cent Rancunes	Frustventil	Sfogarabbia	Desahogo	분풀이
+木枝突刺	木枝突刺	えだづき	Branch Poke	Tapotige	Zweigstoß	Ramostoccata	Punzada Rama	가지찌르기
+鳃咬	鰓咬	エラがみ	Fishious Rend	Branchicrok	Kiemenbiss	Branchiomorso	Branquibocado	아가미물기
+破音	破音	オーバードライブ	Overdrive	Overdrive	Overdrive	Overdrive	Amplificador	오버드라이브
+气场轮	氣場輪	オーラぐるま	Aura Wheel	Roue Libre	Aura-Rad	Ruota d'Aura	Rueda Aural	오라휠
+茶会	茶會	おちゃかい	Teatime	Thérémonie	Teatime	Ora del Tè	Hora del Té	다과회
+火焰球	火焰球	かえんボール	Pyro Ball	Ballon Brûlant	Feuerball	Palla Infuocata	Balón Ígneo	화염볼
+巨兽斩	巨獸斬	きょじゅうざん	Behemoth Blade	Gladius Maximus	Gigantenhieb	Taglio Maestoso	Tajo Supremo	거수참
+巨兽弹	巨獸彈	きょじゅうだん	Behemoth Bash	Aegis Maxima	Gigantenstoß	Colpo Maestoso	Embate Supremo	거수탄
+快速折返	快速折返	クイックターン	Flip Turn	Eau Revoir	Rollwende	Virata	Viraje	퀵턴
+紧咬不放	緊咬不放	くらいつく	Jaw Lock	Croque Fort	Fesselbiss	Morsostretto	Presa Maxilar	물고버티기
+青草滑梯	青草滑梯	グラススライダー	Grassy Glide	Gliss'Herbe	Grasrutsche	Erboscivolata	Fitoimpulso	그래스슬라이더
+指导	指導	コーチング	Coaching	Coaching	Coaching	Coaching	Motivación	코칭
+换场	換場	コートチェンジ	Court Change	Change-Côté	Seitenwechsel	Cambiocampo	Cambio de Cancha	코트체인지
+雷电囚笼	雷電囚籠	サンダープリズン	Thunder Cage	Voltageôle	Blitzgefängnis	Elettrogabbia	Electrojaula	썬더프리즌
+臂贝武器	臂貝武器	シェルアームズ	Shell Side Arm	Kokiyarme	Muschelwaffe	Armaguscio	Moluscañón	셸암즈
+妒火	妒火	しっとのほのお	Burning Jealousy	Feu Envieux	Neidflammen	Fiamminvidia	Envidia Ardiente	질투의불꽃﻿
+丛林治疗	叢林治療	ジャングルヒール	Jungle Healing	Selve Salvatrice	Dschungelheilung	Giunglacura	Cura Selvática	정글힐
+水流连打	水流連打	すいりゅうれんだ	Surging Strikes	Torrent de Coups	Trefferschwall	Idroraffica	Azote Torrencial	수류연타
+鳞射	鱗射	スケイルショット	Scale Shot	Rafale Écailles	Schuppenschuss	Squamacolpo	Ráfaga Escamas	스케일샷
+流星突击	流星突擊	スターアサルト	Meteor Assault	Joute Astrale	Sternensturm	Sfolgorassalto	Asalto Estelar	스타어설트
+灵魂冲击	靈魂衝擊	ソウルクラッシュ	Spirit Break	Choc Émotionnel	Seelenbruch	Frantumanima	Choque Anímico	소울크래시
+魂舞烈音爆	魂舞烈音爆	ソウルビート	Clangorous Soul	Dracacophonie	Seelentanz	Dracofonia	Estruendo Escama	소울비트
+沥青射击	瀝青射擊	タールショット	Tar Shot	Goudronnage	Teerschuss	Colpocatrame	Alquitranazo	타르숏
+大地波动	大地波動	だいちのはどう	Terrain Pulse	Champlification	Feldimpuls	Campopulsar	Pulso de Campo	대지의파동
+极巨炮	極巨炮	ダイマックスほう	Dynamax Cannon	Canon Dynamax	Dynamax-Kanone	Cannone Dynamax	Cañón Dinamax	다이맥스포
+蛸固	蛸固	たこがため	Octolock	Octoprise	Octoklamme	Tentacolock	Octopresa	문어굳히기
+双翼	雙翼	ダブルウイング	Dual Wingbeat	Double Volée	Doppelflügel	Doppia Ala	Ala Bis	더블윙
+装饰	裝飾	デコレーション	Decorate	Nappage	Verzierung	Decorazione	Decoración	데코레이션
+铁蹄光线	鐵蹄光線	てっていこうせん	Steel Beam	Métalaser	Stahlstrahl	Raggio d'Acciaio	Metaláser	철제광선
+电喙	電喙	でんげきくちばし	Bolt Beak	Prise de Bec	Schockschnabel	Beccoshock	Electropico	전격부리
+假跪真撞	假跪真撞	どげざつき	False Surrender	Fourbette	Kniefalltrick	Supplicolpo	Irreverencia	사죄의찌르기
+龙箭	龍箭	ドラゴンアロー	Dragon Darts	Draco-Flèches	Drachenpfeile	Dragofrecce	Dracoflechas	드래곤애로
+巨龙威能	巨龍威能	ドラゴンエナジー	Dragon Energy	Draco-Énergie	Drachenkräfte	Dragoenergia	Dracoenergía	드래곤에너지
+捕兽夹	捕獸夾	トラバサミ	Snap Trap	Troquenard	Fangeisen	Tagliola	Cepo	집게덫
+鼓击	鼓擊	ドラムアタック	Drum Beating	Tambour Battant	Trommelschläge	Tamburattacco	Batería Asalto	드럼어택
+三旋击	三旋擊	トリプルアクセル	Triple Axel	Triple Axel	Dreifach-Axel	Triplo Axel	Triple Axel	트리플악셀
+热沙大地	熱沙大地	ねっさのだいち	Scorching Sands	Sable Ardent	Brandsand	Sabbiardente	Arenas Ardientes	열사의대지
+狙击	狙擊	ねらいうち	Snipe Shot	Tir de Précision	Präzisionsschuss	Tiromirato	Disparo Certero	노려맞히기
+背水一战	背水一戰	はいすいのじん	No Retreat	Ultime Bastion	Finalformation	Spalle al Muro	Bastión Final	배수의진
+爬击	爬擊	はいよるいちげき	Skitter Smack	Ravage Rampant	Krabbelkracher	Strisciacolpo	Golpe Rastrero	엄습하는일격
+诡异咒语	詭異咒語	ぶきみなじゅもん	Eerie Spell	Sort Sinistre	Schauderspruch	Inquietantesimo	Conjuro Funesto	섬뜩한주문
+腐蚀气体	腐蝕氣體	ふしょくガス	Corrosive Gas	Gaz Corrosif	Korrosionsgas	Gas Corrosivo	Gas Corrosivo	부식가스
+雪矛	雪矛	ブリザードランス	Glacial Lance	Lance de Glace	Blizzardlanze	Lancia Glaciale	Lanza Glacial	블리자드랜스
+拦堵	攔堵	ブロッキング	Obstruct	Blocage	Abblocker	Sbarramento	Obstrucción	블로킹
+大快朵颐	大快朵頤	ほおばる	Stuff Cheeks	Garde-à-Joues	Backenstopfer	Riempiguance	Atiborramiento	볼가득넣기
+扑击	撲擊	ボディプレス	Body Press	Big Splash	Body Press	Schiacciacorpo	Plancha Corporal	바디프레스
+灵骚	靈騷	ポルターガイスト	Poltergeist	Esprit Frappeur	Poltergeist	Poltergeist	Poltergeist	폴터가이스트
+魔法粉	魔法粉	まほうのこな	Magic Powder	Poudre Magique	Magiepuder	Magipolvere	Polvo Mágico	마법가루
+薄雾炸裂	薄霧炸裂	ミストバースト	Misty Explosion	Explo-Brume	Nebelexplosion	Nebbioscoppio	Bruma Explosiva	미스트버스트
+无极光束	無極光束	ムゲンダイビーム	Eternabeam	Laser Infinimax	Unendynastrahlen	Raggio Infinito	Rayo Infinito	무한다이빔
+流星光束	流星光束	メテオビーム	Meteor Beam	Laser Météore	Meteorstrahl	Raggiometeora	Rayo Meteórico	메테오빔
+怒火中烧	怒火中燒	もえあがるいかり	Fiery Wrath	Fureur Ardente	Brennender Zorn	Furia Ardente	Furia Candente	타오르는분노
+电力上升	電力上升	ライジングボルト	Rising Voltage	Monte-Tension	Hochspannung	Elettroimpennata	Alto Voltaje	라이징볼트
+雷鸣蹴击	雷鳴蹴擊	らいめいげり	Thunderous Kick	Coup Fulgurant	Donnernder Tritt	Calcio Tonante	Patada Relámpago	천둥차기
+苹果酸	蘋果酸	りんごさん	Apple Acid	Acide Malique	Apfelsäure	Acido Malico	Ácido Málico	사과산
+广域战力	廣域戰力	ワイドフォース	Expanding Force	Vaste Pouvoir	Flächenmacht	Vastenergia	Vasta Fuerza	와이드포스
+广域破坏	廣域破壞	ワイドブレイカー	Breaking Swipe	Abattage	Breitseite	Vastoimpatto	Vasto Impacto	와이드브레이커
+神奇蒸汽	神奇蒸汽	ワンダースチーム	Strange Steam	Vapeur Féérique	Wunderdampf	Vapore Incantato	Cautivapor	원더스팀
+克命爪	剋命爪	フェイタルクロー	Dire Claw	Griffes Funestes	Unheilsklauen	Artigli Fatali	Garra Nociva	페이탈클로
+屏障猛攻	屏障猛攻	バリアーラッシュ	Psyshield Bash	Sprint Bouclier	Barrierenstoß	Barrierassalto	Asalto Barrera	배리어러시
+力量转换	力量轉換	パワーシフト	Power Shift	Échange Force	Kraftwechsel	Scambioforza	Cambiapoder	파워시프트
+岩斧	岩斧	がんせきアックス	Stone Axe	Hache de Pierre	Felsaxt	Rocciascure	Hachazo Pétreo	암석액스
+阳春风暴	陽春風暴	はるのあらし	Springtide Storm	Typhon Passionné	Frühlingsorkan	Tempesta Zefirea	Ciclón Primavera	봄의폭풍
+神秘之力	神秘之力	しんぴのちから	Mystical Power	Force Mystique	Mythenkraft	Forza Mistica	Poder Místico	신비의힘
+大愤慨	大憤慨	だいふんげき	Raging Fury	Grand Courroux	Flammenwut	Ira Furente	Erupción de Ira	대격분
+波动冲	波動衝	ウェーブタックル	Wave Crash	Aquatacle	Wellentackle	Ondaschianto	Envite Acuático	웨이브태클
+叶绿爆震	葉綠爆震	クロロブラスト	Chloroblast	Herblast	Chlorostrahl	Clorofillaser	Clorofiláser	클로로블라스트
+冰山风	冰山風	ひょうざんおろし	Mountain Gale	Bise Glaciaire	Frostfallwind	Soffio d'Iceberg	Viento Carámbano	빙산바람
+胜利之舞	勝利之舞	しょうりのまい	Victory Dance	Danse Victoire	Siegestanz	Danzavittoria	Danza Triunfal	승리의춤
+突飞猛扑	突飛猛撲	ぶちかまし	Headlong Rush	Assaut Frontal	Schmetterramme	Scontro Frontale	Arremetida	들이받기
+毒千针	毒千針	どくばりセンボン	Barb Barrage	Multitoxik	Giftstachelregen	Mille Fielespine	Mil Púas Tóxicas	독침천발
+气场之翼	氣場之翼	オーラウイング	Esper Wing	Ailes Psycho	Auraschwingen	Ali d'Aura	Ala Aural	오라윙
+冤冤相报	冤冤相報	うらみつらみ	Bitter Malice	Cœur de Rancœur	Niedertracht	Livore	Rencor Reprimido	천추지한
+闭关	閉關	たてこもる	Shelter	Mur Fumigène	Refugium	Barricata	Retracción	농성
+三连箭	三連箭	3ぼんのや	Triple Arrows	Triple Flèche	Drillingspfeile	Triplodardo	Triple Flecha	3연화살
+群魔乱舞	群魔亂舞	ひゃっきやこう	Infernal Parade	Cortège Funèbre	Phantomparade	Corteo Spettrale	Marcha Espectral	백귀야행
+秘剑・千重涛	秘劍・千重濤	ひけん・ちえなみ	Ceaseless Edge	Vagues à Lames	Klingenschwall	Lama Milleflutti	Tajo Metralla	비검천중파
+枯叶风暴	枯葉風暴	こがらしあらし	Bleakwind Storm	Typhon Hivernal	Polarorkan	Tempesta Boreale	Vendaval Gélido	찬바람폭풍
+鸣雷风暴	鳴雷風暴	かみなりあらし	Wildbolt Storm	Typhon Fulgurant	Donnerorkan	Tempesta Tonante	Electormenta	번개폭풍
+热沙风暴	熱沙風暴	ねっさのあらし	Sandsear Storm	Typhon Pyrosable	Wüstenorkan	Tempesta Ardente	Simún de Arena	열사의폭풍
+新月祈祷	新月祈禱	みかづきのいのり	Lunar Blessing	Prière Lunaire	Lunargebet	Invocaluna	Plegaria Lunar	초승달의기도
+勇气填充	勇氣填充	ブレイブチャージ	Take Heart	Extravaillance	Mutschub	Baldimpulso	Bálsamo Osado	브레이브차지
+铠农炮	鎧農炮	アーマーキャノン	Armor Cannon	Canon Blindé	Rüstungskanone	Corazza Cannone	Cañón Armadura	아머캐논
+冰旋	冰旋	アイススピナー	Ice Spinner	Cryo-Pirouette	Eiskreisel	Vortighiaccio	Pirueta Helada	아이스스피너
+水波刀	水波刀	アクアカッター	Aqua Cutter	Tranch'Aqua	Aquaschnitt	Idrotaglio	Tajo Acuático	아쿠아커터
+流水旋舞	流水旋舞	アクアステップ	Aqua Step	Danse Aquatique	Wogentanz	Idroballetto	Danza Acuática	아쿠아스텝
+全开猛撞	全開猛撞	アクセルブレイク	Collision Course	Nitro Crash	Kollisionskurs	Turboschianto	Nitrochoque	액셀브레이크
+上菜	上菜	いっちょうあがり	Order Up	Plat du Jour	Auftischen	Alta Cucina	Oído Cocina	한판내기
+闪电猛冲	閃電猛衝	イナズマドライブ	Electro Drift	Turbo Volt	Blitztour	Fulmiscatto	Electroderrape	라이트닝드라이브
+描绘	描繪	うつしえ	Doodle	Décalquage	Abpausen	Ricalco	Decalcomanía	베껴그리기
+电光束	電光束	エレクトロビーム	Electro Shot	Fulgurayon	Stromstrahl	Elettroraggio	Electrorrayo	일렉트로빔
+大扫除	大掃除	おかたづけ	Tidy Up	Grand Nettoyage	Aufräumen	Pulizie	Limpieza General	정리정돈
+扫墓	掃墓	おはかまいり	Last Respects	Hommage Posthume	Letzte Ehre	Omaggio ai KO	Homenaje Póstumo	성묘
+火焰守护	火焰守護	かえんのまもり	Burning Bulwark	Rempart Brûlant	Flammenschild	Egida Ignea	Llama Protectora	화염의수호
+下压踢	下壓踢	かかとおとし	Axe Kick	Talon-Marteau	Fersenkick	Calcio ad Ascia	Patada Hacha	발꿈치찍기
+大灾难	大災難	カタストロフィ	Ruination	Cataclysme	Verderben	Catastrofe	Calamidad	카타스트로피
+随机光	隨機光	きまぐレーザー	Fickle Beam	Laser Hasard	Launenlaser	Irregolaser	Láser Veleidoso	변덕레이저
+巨剑突击	巨劍突擊	きょけんとつげき	Glaive Rush	Charge Glaive	Großklingenstoß	Spadoncarica	Asalto Espadón	대검돌격
+晶光转转	晶光轉轉	キラースピン	Mortal Spin	Toupie Éclat	Letalwirbler	Glitturbine	Giro Mortífero	킬러스핀
+起草	起草	くさわけ	Trailblaze	Désherbaffe	Wegbereiter	Apripista	Abrecaminos	개척하기
+淘金潮	淘金潮	ゴールドラッシュ	Make It Rain	Ruée d'Or	Goldrausch	Corsa all'Oro	Fiebre Dorada	골드러시
+复生祈祷	復生祈禱	さいきのいのり	Revival Blessing	Second Souffle	Vitalsegen	Preghiera Vitale	Plegaria Vital	회생의기도
+精神噪音	精神噪音	サイコノイズ	Psychic Noise	Dissonance Psy	Psycholärm	Psicorumore	Psicorruido	사이코노이즈
+精神剑	精神劍	サイコブレイド	Psyblade	Lame Psychique	Psychoschneide	Psicolama	Psicohojas	사이코블레이드
+冷笑话	冷笑話	さむいギャグ	Chilly Reception	Neigeux de Mots	Eisige Stimmung	Freddura	Fría Acogida	썰렁개그
+闪电强袭	閃電強襲	サンダーダイブ	Supercell Slam	Volt Assaut	Donnerstoß	Elettrotuffo	Plancha Voltaica	썬더다이브
+喷射拳	噴射拳	ジェットパンチ	Jet Punch	Poing Sonique	Düsenhieb	Pugnojet	Puño Jet	제트펀치
+盐腌	鹽醃	しおづけ	Salt Cure	Salaison	Pökelsalz	Sotto Sale	Salazón	소금절이
+断尾	斷尾	しっぽきり	Shed Tail	Queulonage	Schwanzabwurf	Tagliacoda	Autotomía	꼬리자르기
+刷刷茶炮	刷刷茶炮	シャカシャカほう	Matcha Gotcha	Mortier Matcha	Quirlschuss	Spruzzatè	Cañón Batidor	휘적휘적포
+邪毒锁链	邪毒鎖鏈	じゃどくのくさり	Malignant Chain	Chaîne Malsaine	Giftkettung	Intossicatena	Cadena Virulenta	악독사슬
+迅雷	迅雷	じんらい	Thunderclap	Vif Éclair	Sturmblitz	Saetta	Relámpago Súbito	질풍신뢰
+线阱	線阱	スレッドトラップ	Silk Trap	Piège de Fil	Fadenfalle	Telatrappola	Telatrampa	스레드트랩
+迅子利刃	迅子利刃	タキオンカッター	Tachyon Cutter	Lame Tachyonique	Tachyon-Schnitt	Tachiontaglio	Tajo Taquión	타키온커터
+双光束	雙光束	ツインビーム	Twin Beam	Double Laser	Doppelstrahl	Doppioraggio	Láser Doble	트윈빔
+棘藤棒	棘藤棒	ツタこんぼう	Ivy Cudgel	Massue Liane	Rankenkeule	Clava di Liane	Garrote Liana	덩굴방망이
+巨力锤	巨力錘	デカハンマー	Gigaton Hammer	Marteau Mastoc	Riesenhammer	Granmartello	Martillo Colosal	거대해머
+晶光星群	晶光星群	テラクラスター	Tera Starstorm	Pluie Térastrale	Tera-Sternhagel	Teracluster	Teraclúster	테라클러스터
+太晶爆发	太晶爆發	テラバースト	Tera Blast	Téra Explosion	Tera-Ausbruch	Terascoppio	Teraexplosión	테라버스트
+电光双击	電光雙擊	でんこうそうげき	Double Shock	Double Décharge	Zweifachladung	Doppiolampo	Electropalmas	전광쌍격
+仆刀	仆斬	ドゲザン	Kowtow Cleave	Génusection	Kniefallspalter	Genufendente	Genufendiente	도각참
+虫扑	蟲撲	とびつく	Pounce	Bond	Anspringen	Balzo	Brinco	달려들기
+龙声鼓舞	龍聲鼓舞	ドラゴンエール	Dragon Cheer	Cri Draconique	Drachenschrei	Grido del Drago	Bramido Dragón	드래곤옐
+千变万花	千變萬花	トリックフラワー	Flower Trick	Magie Florale	Blumentrick	Prestigiafiore	Truco Floral	트릭플라워
+三连钻	三連鑽	トリプルダイブ	Triple Dive	Triple Plongeon	Tauchtriade	Triplo Tuffo	Triple Inmersión	트리플다이브
+鼠数儿	鼠數兒	ネズミざん	Population Bomb	Prolifération	Mäuseplage	Infestazione	Proliferación	찍찍베기
+硬压	硬壓	ハードプレス	Hard Press	Pression Extrême	Stahlpresse	Pressa d'Acciaio	Prensa Metálica	하드프레스
+水蒸气	水蒸氣	ハイドロスチーム	Hydro Steam	Hydrovapeur	Hydrodampf	Idrovapore	Hidrovapor	하이드로스팀
+强力钻	強力鑽	ハイパードリル	Hyper Drill	Hyperceuse	Hyperbohrer	Ipertrapano	Hipertaladro	하이퍼드릴
+辣椒精华	辣椒精華	ハバネロエキス	Spicy Extract	Habanerage	Chili-Essenz	Essenza Piccante	Extracto Picante	하바네로엑기스
+快手还击	快手還擊	はやてがえし	Upper Hand	Prio-Parade	Schnellkonter	Colpo di Mano	Palma Rauda	기선제압
+强刃攻击	強刃攻擊	パワフルエッジ	Mighty Cleave	Lame Puissante	Wuchtklinge	Taglio Poderoso	Filo Potente	파워풀에지
+泼冷水	潑冷水	ひやみず	Chilling Water	Douche Froide	Kalte Dusche	Doccia Fredda	Agua Fría	찬물끼얹기
+血月	血月	ブラッドムーン	Blood Moon	Lune Rouge	Blutmond	Luna Rossa	Luna Roja	블러드문
+闪焰高歌	閃焰高歌	フレアソング	Torch Song	Chant Flamboyant	Loderlied	Canzone Ardente	Canto Ardiente	플레어송
+愤怒之拳	憤怒之拳	ふんどのこぶし	Rage Fist	Poing de Colère	Zornesfaust	Pugno Furibondo	Puño Furia	분노의주먹
+疾速转轮	疾速轉輪	ホイールスピン	Spin Out	Dérapage	Reifendrehung	Slittaruote	Quemarrueda	휠스핀
+复仇	復仇	ほうふく	Comeuppance	Vindicte	Vendetta	Ritorsione	Resarcimiento	앙갚음
+糖浆炸弹	糖漿炸彈	みずあめボム	Syrup Bomb	Bombe au Sirop	Sirupbombe	Bomba Sciroppata	Bomba Caramelo	시럽봄
+魅诱之声	魅誘之聲	みわくのボイス	Alluring Voice	Voix Envoûtante	Lockstimme	Ammaliavoce	Canto Encantador	매혹의보이스
+甩肉	甩肉	みをけずる	Fillet Away	Décharnement	Abspaltung	Alleggerimento	Deslome	제살깎기
+悔念剑	悔念劍	むねんのつるぎ	Bitter Blade	Lame en Peine	Reueschwert	Lama del Rimorso	Espada Lamento	원념의칼
+豁出去	豁出去	やけっぱち	Temper Flare	Indignition	Frustflamme	Rabbia Bruciante	Cólera Ardiente	열불내기
+雪景	雪景	ゆきげしき	Snowscape	Chute de Neige	Schneelandschaft	Vista Innevata	Paisaje Nevado	설경
+琉光冲激	琉光衝激	ルミナコリジョン	Lumina Crash	Lumino-Impact	Lichteinschlag	Fotocollisione	Fotocolisión	루미나콜리전
+怒牛	怒牛	レイジングブル	Raging Bull	Taurogne	Rasender Stier	Scatenatoro	Furia Taurina	레이징불
+黑暗暴冲	黑暗暴衝	ダークアクセル	Wicked Torque	Crash Obscur	Finsterturbo	Turbotenebra	Ominochoque	다크액셀
+灼热暴冲	灼熱暴衝	バーンアクセル	Blazing Torque	Crash Brûlant	Hitzeturbo	Turboustione	Pirochoque	번액셀
+剧毒暴冲	劇毒暴衝	ポイズンアクセル	Noxious Torque	Crash Toxique	Toxiturbo	Turbotossina	Ponzochoque	포이즌액셀
+魔法暴冲	魔法暴衝	マジカルアクセル	Magical Torque	Crash Magique	Zauberturbo	Turboincanto	Feerichoque	매지컬액셀
+格斗暴冲	格鬥暴衝	ファイトアクセル	Combat Torque	Crash Musclé	Raufturbo	Turborissa	Pugnachoque	파이트액셀
+归无之光	歸無之光	無に帰す光	Nihil Light	Lux Nihilum	Tilgungslicht	Tabula Laser	Luz Devastadora	니힐레이저

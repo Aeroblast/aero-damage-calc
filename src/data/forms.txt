@@ -1,0 +1,78 @@
+0003	01-Mega
+0006	01-Mega-X	02-Mega-Y
+0009	01-Mega
+0015	01-Mega
+0018	01-Mega
+0026	01-Alola
+0036	01-Mega
+0038	01-Alola
+0059	01-Hisui
+0065	01-Mega
+0071	01-Mega
+0080	01-Mega	02-Galar
+0094	01-Mega
+0115	01-Mega
+0121	01-Mega
+0127	01-Mega
+0128	01-Paldea-Combat	02-Paldea-Blaze	03-Paldea-Aqua
+0130	01-Mega
+0142	01-Mega
+0149	01-Mega
+0154	01-Mega
+0157	01-Hisui
+0160	01-Mega
+0181	01-Mega
+0199	01-Galar
+0208	01-Mega
+0212	01-Mega
+0214	01-Mega
+0227	01-Mega
+0229	01-Mega
+0248	01-Mega
+0282	01-Mega
+0302	01-Mega
+0306	01-Mega
+0308	01-Mega
+0310	01-Mega
+0319	01-Mega
+0323	01-Mega
+0334	01-Mega
+0351	01-Sunny	02-Rainy	03-Snowy
+0354	01-Mega
+0358	01-Mega
+0359	01-Mega
+0362	01-Mega
+0428	01-Mega
+0445	01-Mega
+0448	01-Mega
+0460	01-Mega
+0475	01-Mega
+0478	01-Mega
+0479	01-Heat	02-Wash	03-Frost	04-Fan	05-Mow
+0500	01-Mega
+0503	01-Hisui
+0530	01-Mega
+0531	01-Mega
+0571	01-Hisui
+0609	01-Mega
+0618	01-Galar
+0623	01-Mega
+0652	01-Mega
+0655	01-Mega
+0658	03-Mega
+0670	05-Eternal	06-Mega
+0678	01-F	02-M-Mega
+0681	00-Shield	01-Blade
+0701	01-Mega
+0706	01-Hisui
+0711	01-Small	02-Large	03-Super
+0713	01-Hisui
+0724	01-Hisui
+0740	01-Mega
+0745	01-Midnight	02-Dusk
+0780	01-Mega
+0877	01-Hangry
+0902	01-F
+0952	01-Mega
+0964	01-Hero
+0970	01-Mega
