@@ -1,5 +1,5 @@
 # Aero Damage Calc
-基于 `@smogon/calc` 的宝可梦伤害计算器 UI。
+基于 [@smogon/calc](https://github.com/smogon/damage-calc/) 的宝可梦伤害计算器 UI。
 
 ## 饼
 目标，想写，但不见得动手
